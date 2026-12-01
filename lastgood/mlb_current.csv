@@ -167,7 +167,7 @@ Cade Horton,CHC,165
 Spencer Torkelson,DET,166
 Tatsuya Imai,HOU,167
 Jac Caglianone,KC,168
-Kenley Jansen,DET,169
+Kenley Jansen,SF,169
 Alec Burleson,STL,170
 Adley Rutschman,BOS,171
 Carlos Rodon,NYY,172
@@ -186,13 +186,13 @@ Chandler Simpson,TB,184
 Kris Bubic,CLE,185
 Shane McClanahan,TB,186
 Heliot Ramos,NYY,187
-Daulton Varsho,FA,188
+Daulton Varsho,PHI,188
 Wilyer Abreu,BOS,189
 Trevor Megill,MIL,190
 Bryson Stott,PHI,191
 Christian Walker,HOU,192
 Zac Gallen,FA,193
-Matthew Boyd,FA,194
+Matthew Boyd,TB,194
 Royce Lewis,LAD,195
 Daylen Lile,WSH,196
 Addison Barger,TOR,197
@@ -206,7 +206,7 @@ Andrew Abbott,CIN,204
 Colson Montgomery,CWS,205
 Abner Uribe,MIL,206
 Dennis Santana,FA,207
-Gleyber Torres,FA,208
+Gleyber Torres,PHI,208
 Kerry Carpenter,DET,209
 Jackson Holliday,BAL,210
 Isaac Paredes,HOU,211
@@ -220,7 +220,7 @@ Gabriel Moreno,ARI,218
 Samuel Basallo,BAL,219
 Konnor Griffin,PIT,220
 Jack Leiter,TEX,221
-Ramon Laureano,FA,222
+Ramon Laureano,PHI,222
 Kevin McGonigle,DET,223
 Trent Grisham,FA,224
 Xander Bogaerts,SD,225
@@ -256,7 +256,7 @@ Bryce Miller,KC,254
 J.T. Realmuto,PHI,255
 Cody Ponce,TOR,256
 Luis Arraez,NYY,257
-Jose Caballero,NYY,258
+Jose Caballero,SEA,258
 Dylan Crews,WSH,259
 Josh Lowe,LAA,260
 Chase DeLauter,CLE,261
@@ -285,7 +285,7 @@ Andrew Painter,PHI,283
 Kyle Teel,CWS,284
 Matt Shaw,CHC,285
 Roki Sasaki,LAD,286
-Clay Holmes,FA,287
+Clay Holmes,LAD,287
 Mark Vientos,NYM,288
 Sean Manaea,NYM,289
 Jordan Westburg,BAL,290
@@ -374,7 +374,7 @@ JoJo Romero,SD,372
 J.P. Crawford,FA,373
 Robby Snelling,MIA,374
 Garrett Cleavinger,TB,375
-Jeffrey Springs,FA,376
+Jeffrey Springs,TB,376
 Mike Yastrzemski,ATL,377
 Lenyn Sosa,TOR,378
 Taj Bradley,FA,379
@@ -425,7 +425,7 @@ Robert Stephenson,LAD,423
 Adrian Morejon,TOR,424
 Luis Morales,ATH,425
 Justin Verlander,FA,426
-Zack Littell,FA,427
+Zack Littell,TB,427
 Victor Robles,FA,428
 Victor Caratini,MIN,429
 Parker Meadows,DET,430
@@ -456,7 +456,7 @@ Cole Sands,MIN,454
 Camilo Doval,SF,455
 Hogan Harris,ATH,456
 Payton Tolle,BOS,457
-Pavin Smith,FA,458
+Pavin Smith,CIN,458
 Colt Emerson,SEA,459
 Anthony Kay,CWS,460
 Eric Lauer,FA,461
@@ -514,7 +514,7 @@ Hunter Gaddis,CLE,512
 Fernando Cruz,FA,513
 Cole Henry,WSH,514
 Joshua Baez,STL,515
-Yoan Moncada,FA,516
+Yoan Moncada,CHC,516
 Kyle Freeland,FA,517
 Hunter Harvey,FA,518
 Calvin Faucher,MIA,519
@@ -562,7 +562,7 @@ Davis Schneider,FA,560
 Zack Gelof,ATH,561
 Adael Amador,COL,562
 Lance McCullers Jr.,FA,563
-Gavin Lux,FA,564
+Gavin Lux,CIN,564
 Christopher Morel,FA,565
 Janson Junk,MIA,566
 Bryan Baker,TB,567
@@ -576,9 +576,9 @@ Christian Encarnacion-Strand,BAL,574
 Aaron Ashby,MIL,575
 Brad Lord,WSH,576
 Chris Paddack,FA,577
-Steven Okert,FA,578
+Steven Okert,MIN,578
 Drew Anderson,DET,579
-Aaron Civale,FA,580
+Aaron Civale,BOS,580
 Jonah Heim,FA,581
 Brooks Raley,FA,582
 Ryan Thompson,FA,583
@@ -615,7 +615,7 @@ Liam Hicks,TB,613
 Graham Ashcraft,CIN,614
 Richard Fitts,STL,615
 Anthony Bender,MIA,616
-Isiah Kiner-Falefa,FA,617
+Isiah Kiner-Falefa,ATH,617
 Javier Sanoja,MIA,618
 Blake Treinen,FA,619
 Aidan Miller,PHI,620
@@ -630,7 +630,7 @@ Edmundo Sosa,MIN,628
 Casey Schmitt,SF,629
 Miguel Rojas,FA,630
 Tyler Kinley,FA,631
-Will Benson,FA,632
+Will Benson,LAA,632
 Davis Martin,COL,633
 CJ Kayfus,CLE,634
 Ronny Mauricio,NYM,635
@@ -679,7 +679,7 @@ Greg Weissert,BOS,677
 J.T. Ginn,ATH,678
 Brusdar Graterol,FA,679
 Nathan Church,STL,680
-Cole Sulser,FA,681
+Cole Sulser,CIN,681
 Christian Scott,NYM,682
 Carlos Santana,SEA,683
 Wandy Peralta,SD,684
@@ -738,13 +738,13 @@ Jose Urquidy,FA,736
 David Morgan,SD,737
 Ryan Yarbrough,CHC,738
 Elmer Rodriguez,NYY,739
-Joel Payamps,ATL,740
+Joel Payamps,NYM,740
 Hector Rodriguez,CIN,741
 Ricky Tiedemann,TOR,742
 JJ Bleday,CIN,743
 Sam Bachman,LAA,744
 Dietrich Enns,FA,745
-JP Sears,FA,746
+JP Sears,PIT,746
 Rob Zastryzny,FA,747
 Quinn Mathews,STL,748
 Bradgley Rodriguez,SD,749
@@ -762,13 +762,13 @@ James Outman,FA,760
 Julian Fernandez,FA,761
 Kade Anderson,SEA,762
 Grant Anderson,MIL,763
-Connor Wong,FA,764
+Connor Wong,PIT,764
 Austin Warren,NYM,765
 Brandon Eisert,PIT,766
 DL Hall,MIL,767
 Michael Kopech,FA,768
 Taylor Clarke,FA,769
-Hayden Harris,COL,770
+Hayden Harris,TEX,770
 Josh Sborz,FA,771
 Alex Freeland,LAD,772
 Justin Martinez,ARI,773
@@ -833,7 +833,7 @@ Taylor Walls,TB,831
 Logan Allen,FA,832
 Alex Cobb,FA,833
 Edgardo Henriquez,LAD,834
-Paul Blackburn,FA,835
+Paul Blackburn,NYY,835
 Jaxon Wiggins,CHC,836
 Ian Hamilton,FA,837
 Shane Drohan,MIL,838
@@ -882,7 +882,7 @@ Connor Prielipp,MIN,880
 Andrew Fischer,MIL,881
 Adrian Del Castillo,ARI,882
 Kaelen Culpepper,MIN,883
-Yohel Pozo,FA,884
+Yohel Pozo,PIT,884
 Chris Murphy,CWS,885
 Ryan Sloan,SEA,886
 Zack Kelly,LAD,887
@@ -959,7 +959,7 @@ Tyler Fitzgerald,LAD,957
 Grant Wolfram,BAL,958
 Gavin Stone,LAD,959
 Andres Chaparro,WSH,960
-Craig Kimbrel,FA,961
+Craig Kimbrel,KC,961
 Alek Manoah,FA,962
 Jordan Wicks,CHC,963
 Rowdy Tellez,FA,964
@@ -974,11 +974,11 @@ Jesus Rodriguez,SF,972
 Andrew Morris,MIN,973
 Rob Refsnyder,FA,974
 Luis Gastelum,STL,975
-Bailey Falter,FA,976
+Bailey Falter,LAA,976
 Rece Hinds,FA,977
 Ty Johnson,TB,978
 Josiah Gray,FA,979
-Randal Grichuk,FA,980
+Randal Grichuk,MIA,980
 Colin Holderman,CLE,981
 Dylan Smith,SF,982
 Abimelec Ortiz,WSH,983
@@ -990,7 +990,7 @@ John Brebbia,FA,988
 Andrew Knizner,FA,989
 Kervin Castro,NYY,990
 Leo Rivas,SEA,991
-Philip Abner,WSH,992
+Philip Abner,NYY,992
 Jaden Hill,COL,993
 Brandyn Garcia,ARI,994
 Jeimer Candelario,FA,995
@@ -1051,12 +1051,12 @@ Will Brennan,FA,1049
 Jhony Brito,SD,1050
 Reese McGuire,FA,1051
 Franco Aleman,CLE,1052
-Myles Straw,FA,1053
+Myles Straw,KC,1053
 Trent Thornton,FA,1054
 Albert Suarez,FA,1055
 Peyton Pallette,CWS,1056
 Max Schuemann,NYY,1057
-Dylan Ross,FA,1058
+Dylan Ross,DET,1058
 Chase Petty,CIN,1059
 Luis Curvelo,WSH,1060
 Jackson Rutledge,FA,1061
@@ -1079,7 +1079,7 @@ Jake Rogers,FA,1077
 Lucas Braun,KC,1078
 Chase Shugart,PHI,1079
 Danny Young,ATL,1080
-Jose Tena,CLE,1081
+Jose Tena,ATL,1081
 Evan Reifert,HOU,1082
 Tim Mayza,PHI,1083
 Jhancarlos Lara,WSH,1084
@@ -1096,7 +1096,7 @@ Kohl Drake,ARI,1094
 Korey Lee,FA,1095
 Zach McCambley,CIN,1096
 Peter Lambert,HOU,1097
-Tyler Locklear,ARI,1098
+Tyler Locklear,FA,1098
 Luis Perales,WSH,1099
 Deyvison De Los Santos,MIA,1100
 Cionel Perez,NYM,1101
@@ -1168,10 +1168,10 @@ Angel Perdomo,FA,1166
 Shane Murphy,CWS,1167
 Miguel Castro,LAA,1168
 Scott Effross,SEA,1169
-Nolan Hoffman,KC,1170
+Nolan Hoffman,PIT,1170
 Ronan Kopp,LAD,1171
 Jorge Alcala,FA,1172
-Garrett Acton,MIN,1173
+Garrett Acton,FA,1173
 Duncan Davitt,CIN,1174
 Ty Madden,DET,1175
 Jon Gray,FA,1176
@@ -1241,7 +1241,7 @@ Grant Hartwig,FA,1239
 Jhonathan Diaz,FA,1240
 Welinton Herrera,COL,1241
 Tucker Davidson,FA,1242
-Jake Eder,FA,1243
+Jake Eder,TB,1243
 Eric Cerantola,SF,1244
 K.C. Hunt,TB,1245
 Zach Franklin,NYM,1246
@@ -1277,7 +1277,7 @@ Tanner Houck,BOS,1275
 Josh Ekness,MIA,1276
 Tyler Uberstine,ATL,1277
 Genesis Cabrera,KC,1278
-Blake Walston,FA,1279
+Blake Walston,MIN,1279
 Michael Darrell-Hicks,PIT,1280
 Rolddy Munoz,ATL,1281
 Yovanny Cruz,WSH,1282
@@ -1381,7 +1381,7 @@ Logan VanWey,HOU,1379
 Caden Dana,LAA,1380
 Andry Lara,FA,1381
 McCade Brown,COL,1382
-Carson Palmquist,FA,1383
+Carson Palmquist,WSH,1383
 Sam Aldegheri,LAA,1384
 Tyron Guerrero,BOS,1385
 Jonathan Cannon,CWS,1386
@@ -1464,14 +1464,14 @@ Michael Helman,ATL,1462
 Tirso Ornelas,FA,1463
 Orlando Arcia,FA,1464
 Nate Eaton,ATH,1465
-LaMonte Wade Jr.,FA,1466
+LaMonte Wade Jr.,ARI,1466
 DJ LeMahieu,FA,1467
 Mark Canha,FA,1468
 Kyle Farmer,FA,1469
 Gio Urshela,FA,1470
 Chas McCormick,PIT,1471
 Brendan Rodgers,BOS,1472
-Ildemaro Vargas,FA,1473
+Ildemaro Vargas,MIA,1473
 Yanquiel Fernandez,FA,1474
 Nick Sogard,BOS,1475
 Matthew Lugo,KC,1476
