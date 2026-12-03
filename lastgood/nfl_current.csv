@@ -92,9 +92,9 @@ Omar Cooper Jr.,NYJ,90
 Keenan Allen,SF,91
 T.J. Hockenson,MIN,92
 Kirk Cousins,MIN,93
-Germie Bernard,PIT,94
-Khalil Shakir,BUF,95
-Travis Etienne Jr.,NO,96
+Khalil Shakir,BUF,94
+Travis Etienne Jr.,NO,95
+Germie Bernard,PIT,96
 David Montgomery,HOU,97
 Jacory Croskey-Merritt,WAS,98
 Cam Ward,TEN,99
@@ -106,13 +106,13 @@ Antonio Williams,WAS,104
 Bryce Young,CAR,105
 Braelon Allen,NYJ,106
 Tyler Warren,IND,107
-Jordan Mason,MIN,108
-Konata Mumpfield,LAR,109
+Konata Mumpfield,LAR,108
+Jordan Mason,MIN,109
 Tucker Kraft,GB,110
 Dalton Kincaid,BUF,111
 Aaron Jones Sr.,MIN,112
-Matthew Stafford,LAR,113
-Malachi Fields,NYG,114
+Malachi Fields,NYG,113
+Matthew Stafford,LAR,114
 Fernando Mendoza,LV,115
 J.J. McCarthy,NYG,116
 Chig Okonkwo,WAS,117
@@ -138,8 +138,8 @@ DeMario Douglas,NE,136
 Mike Gesicki,CIN,137
 Xavier Hutchinson,HOU,138
 Jeremiyah Love,ARI,139
-Dylan Sampson,CLE,140
-Marvin Harrison Jr.,HOU,141
+Marvin Harrison Jr.,HOU,140
+Dylan Sampson,CLE,141
 Mike Washington Jr.,LV,142
 Dallas Goedert,PHI,143
 Kenny Gainwell,TB,144
@@ -153,11 +153,11 @@ Mark Andrews,BAL,151
 Pat Freiermuth,PIT,152
 Sam Darnold,SEA,153
 Minnesota Vikings,MIN,154
-Seattle Seahawks,SEA,155
+Denver Broncos,DEN,155
 Colby Parkinson,LAR,156
 Keon Coleman,BUF,157
 Darren Waller,CAR,158
-Denver Broncos,DEN,159
+Seattle Seahawks,SEA,159
 Pittsburgh Steelers,PIT,160
 Anthony Richardson Sr.,IND,161
 Michael Mayer,LV,162
@@ -167,8 +167,8 @@ Ja'Kobi Lane,BAL,165
 Tampa Bay Buccaneers,TB,166
 San Francisco 49ers,SF,167
 Rashod Bateman,BAL,168
-Tyler Higbee,LAR,169
-Justice Hill,BAL,170
+Justice Hill,BAL,169
+Tyler Higbee,LAR,170
 Jacksonville Jaguars,JAC,171
 RJ Harvey,DEN,172
 Alvin Kamara,NO,173
@@ -199,15 +199,15 @@ Roman Wilson,PIT,197
 Mason Taylor,NYJ,198
 Evan McPherson,CIN,199
 Jason Myers,SEA,200
-Sione Vaki,DET,201
-Eli Raridon,NE,202
-Darnell Washington,PIT,203
+Eli Raridon,NE,201
+Darnell Washington,PIT,202
+Sione Vaki,DET,203
 Kansas City Chiefs,KC,204
-Kimani Vidal,LAC,205
-Quentin Johnston,LAC,206
-Shedeur Sanders,CLE,207
-Travis Hunter,JAC,208
-Seth McGowan,IND,209
+Quentin Johnston,LAC,205
+Kimani Vidal,LAC,206
+Seth McGowan,IND,207
+Shedeur Sanders,CLE,208
+Travis Hunter,JAC,209
 Cairo Santos,CHI,210
 Kalif Raymond,CHI,211
 Evan Engram,DEN,212
@@ -215,83 +215,83 @@ Devin Singletary,NYG,213
 Green Bay Packers,GB,214
 Chris Bell,MIA,215
 Jerry Jeudy,CLE,216
-Mack Hollins,NE,217
-Ray Davis,BUF,218
+Ray Davis,BUF,217
+Mack Hollins,NE,218
 Rashid Shaheed,SEA,219
-J.K. Dobbins,DEN,220
-Jordan Watkins,SF,221
-Treylon Burks,WAS,222
-Cyrus Allen,KC,223
-Chase McLaughlin,TB,224
-Jake Bates,DET,225
-Cincinnati Bengals,CIN,226
-Kayshon Boutte,HOU,227
-Los Angeles Rams,LAR,228
+Jordan Watkins,SF,220
+Treylon Burks,WAS,221
+Cyrus Allen,KC,222
+Tyler Bass,BUF,223
+Jake Bates,DET,224
+Los Angeles Rams,LAR,225
+Kayshon Boutte,HOU,226
+Brian Robinson Jr.,ATL,227
+Cleveland Browns,CLE,228
 Cooper Kupp,SEA,229
 Isaac TeSlaa,DET,230
-Dohnte Meyers,CIN,231
-Brian Robinson Jr.,ATL,232
-Cade Otton,TB,233
-Oronde Gadsden II,LAC,234
-Austin Ekeler,WAS,235
+J.K. Dobbins,FA,231
+Dohnte Meyers,CIN,232
+Austin Ekeler,WAS,233
+Cade Otton,TB,234
+Oronde Gadsden II,LAC,235
 Dontayvion Wicks,PHI,236
-Tyler Bass,BUF,237
-Cleveland Browns,CLE,238
-Keaton Mitchell,LAC,239
+Chase McLaughlin,TB,237
+Cincinnati Bengals,CIN,238
+Audric Estime,NO,239
 Chris Boswell,PIT,240
 Brandon Aiyuk,WAS,241
-Audric Estime,NO,242
+Keaton Mitchell,LAC,242
 Kyle Williams,NE,243
 TreVeyon Henderson,NE,244
 Buffalo Bills,BUF,245
 Jake Ferguson,DAL,246
 MarShawn Lloyd,GB,247
 Gunnar Helm,TEN,248
-Tyrone Tracy Jr.,NYG,249
-Chicago Bears,CHI,250
+Chicago Bears,CHI,249
+Tyrone Tracy Jr.,NYG,250
 Ty Johnson,BUF,251
 Darius Cooper,PHI,252
 Detroit Lions,DET,253
 Jonathon Brooks,CAR,254
 Jalen Nailor,LV,255
-Emanuel Wilson,SEA,256
-Jalen McMillan,TB,257
-Eddy Pineiro,SF,258
-Jaylen Wright,MIA,259
-New England Patriots,NE,260
-Sam Roush,CHI,261
-Calvin Ridley,TEN,262
-Cameron Dicker,LAC,263
-Baltimore Ravens,BAL,264
-Jauan Jennings,FA,265
-Sean Tucker,TB,266
-Wil Lutz,DEN,267
-Jahan Dotson,ATL,268
-Nicholas Singleton,TEN,269
-Spencer Shrader,IND,270
-Tommy DeVito,NE,271
-Darnell Mooney,NYG,272
-Savion Williams,GB,273
-Tank Bigsby,PHI,274
+Tank Bigsby,PHI,256
+Emanuel Wilson,SEA,257
+Jalen McMillan,TB,258
+Eddy Pineiro,SF,259
+Jaylen Wright,MIA,260
+New England Patriots,NE,261
+Sam Roush,CHI,262
+Sean Tucker,TB,263
+Calvin Ridley,TEN,264
+Cameron Dicker,LAC,265
+Baltimore Ravens,BAL,266
+Jauan Jennings,FA,267
+Wil Lutz,DEN,268
+Jahan Dotson,ATL,269
+Nicholas Singleton,TEN,270
+Trey Smack,GB,271
+Tommy DeVito,NE,272
+Darnell Mooney,NYG,273
+Savion Williams,GB,274
 Bryce Lance,NO,275
 Philadelphia Eagles,PHI,276
-Efton Chism III,NE,277
-New York Giants,NYG,278
-Trey Smack,GB,279
-Laquon Treadwell,IND,280
-Tyjae Spears,TEN,281
-New Orleans Saints,NO,282
+Chris Brooks,GB,277
+Efton Chism III,NE,278
+New Orleans Saints,NO,279
+Spencer Shrader,IND,280
+Laquon Treadwell,IND,281
+New York Giants,NYG,282
 Noah Fant,NO,283
 Mason Rudolph,PIT,284
 Carson Beck,ARI,285
-Andy Borregales,NE,286
+Dominic Zvada,NYG,286
 Eli Stowers,PHI,287
 Drew Lock,SEA,288
 Brevyn Spann-Ford,DAL,289
 Drake Maye,NE,290
-Chris Brooks,GB,291
-Harrison Butker,KC,292
-Dominic Zvada,NYG,293
+Tyjae Spears,TEN,291
+Andy Borregales,NE,292
+Matt Gay,LV,293
 Roschon Johnson,CHI,294
 Kyle McCord,MIA,295
 DJ Giddens,IND,296
@@ -304,26 +304,26 @@ Charlie Kolar,LAC,302
 Malik Willis,MIA,303
 Theo Johnson,NYG,304
 Demarcus Robinson,SF,305
-Washington Commanders,WAS,306
-Emari Demercado,HOU,307
-Zachariah Branch,ATL,308
+Las Vegas Raiders,LV,306
+Zachariah Branch,ATL,307
+Emari Demercado,HOU,308
 Lamar Jackson,BAL,309
-Las Vegas Raiders,LV,310
+Washington Commanders,WAS,310
 Adam Randall,BAL,311
 Atlanta Falcons,ATL,312
 James Conner,ARI,313
-Jordan James,SF,314
-Tyler Loop,BAL,315
+Jake Elliott,PHI,314
+Jordan James,SF,315
 Mac Jones,SF,316
-Los Angeles Chargers,LAC,317
+Carolina Panthers,CAR,317
 Josh Cameron,JAC,318
-Trevor Etienne,CAR,319
-Marlin Klein,HOU,320
-Kevin Coleman Jr.,MIA,321
-Matt Gay,LV,322
-Kaytron Allen,MIA,323
-Tory Horton,SEA,324
-Oscar Delp,NO,325
+Marlin Klein,HOU,319
+Kevin Coleman Jr.,MIA,320
+Trevor Etienne,CAR,321
+Drew Stevens,WAS,322
+Tory Horton,SEA,323
+Oscar Delp,NO,324
+Kaytron Allen,MIA,325
 Xavier Legette,CAR,326
 Ben Sinnott,WAS,327
 Andrei Iosivas,CIN,328
@@ -342,7 +342,7 @@ Kyler Murray,MIN,340
 CJ Donaldson,NO,341
 Van Jefferson,WAS,342
 Mitchell Evans,CAR,343
-Jake Elliott,PHI,344
+Harrison Butker,KC,344
 Tutu Atwell,LAR,345
 Raheim Sanders,CLE,346
 Tahj Brooks,CIN,347
@@ -351,18 +351,18 @@ Skyler Bell,BUF,349
 Dawson Knox,BUF,350
 Nate Boerkircher,JAC,351
 Max Hurleman,PIT,352
-Drew Stevens,WAS,353
-Andre Szmyt,CLE,354
-Carolina Panthers,CAR,355
+Andre Szmyt,CLE,353
+Jason Sanders,NYJ,354
+Los Angeles Chargers,LAC,355
 Jalen Royals,KC,356
-Jason Sanders,NYJ,357
+Tyler Loop,BAL,357
 Ja'Tavion Sanders,CAR,358
 KaVontae Turpin,DAL,359
 Elijah Mitchell,FA,360
 Kendre Miller,DAL,361
-Indianapolis Colts,IND,362
-Dallas Cowboys,DAL,363
-Tennessee Titans,TEN,364
+Tennessee Titans,TEN,362
+Indianapolis Colts,IND,363
+Dallas Cowboys,DAL,364
 Josh Cuevas,BAL,365
 Josh Johnson,ARI,366
 Marcus Mariota,WAS,367
