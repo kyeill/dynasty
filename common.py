@@ -31,6 +31,7 @@ after touching anything in here.
 from __future__ import annotations
 
 import csv
+import hashlib
 import io
 import json
 import math
@@ -969,8 +970,38 @@ def _recovery_note(path: Path) -> str:
     return f"recovered {when}"
 
 
-def guard_source(rows: list[dict], sport: str, source: str,
-                 floor: int) -> tuple[list[dict], dict]:
+def _content_stamp(path: Path, rows: list[dict]) -> float:
+    """Days since this source's content last actually changed.
+
+    The staleness guards elsewhere ask "did the fetch work?" and "what date
+    does the source claim?". Neither catches a source that answers happily
+    forever with numbers that stopped moving, and a source with no publish
+    date has nothing to interrogate -- FantasyCalc serves no Last-Modified and
+    carries no timestamp in its payload.
+
+    So the content becomes its own witness: fingerprint it, and remember when
+    the fingerprint last moved. Sources that legitimately freeze -- every MLB
+    list between October and March -- simply don't opt in.
+    """
+    stamp = path.with_suffix(".changed")
+    digest = hashlib.sha256(
+        repr([sorted(r.items()) for r in rows]).encode("utf-8")).hexdigest()[:16]
+    now = datetime.now(timezone.utc)
+    try:
+        when_s, _, prev = stamp.read_text(encoding="utf-8").strip().partition(" ")
+        when = datetime.fromisoformat(when_s)
+    except (OSError, ValueError):
+        prev, when = "", None
+
+    if when is None or prev != digest:
+        stamp.write_text(f"{now.isoformat(timespec='seconds')} {digest}",
+                         encoding="utf-8")
+        return 0.0
+    return (now - when).total_seconds() / 86400
+
+
+def guard_source(rows: list[dict], sport: str, source: str, floor: int,
+                 content_stale_days: int = 0) -> tuple[list[dict], dict]:
     """Bank a healthy pull; fall back to the last good one when a source dies.
 
     Hashtag's keeper page went from 760 rows to zero on 2026-08-28 -- returning
@@ -983,6 +1014,11 @@ def guard_source(rows: list[dict], sport: str, source: str,
 
     Deliberately NOT silent: a stale source blended into a fresh board is the
     quiet-wrong-answer case, so every fallback is reported with its age.
+
+    `content_stale_days`, when set, additionally fails a source whose payload
+    has been byte-identical that long -- the frozen-but-answering case a row
+    count cannot see. Left at 0 for sources that report their own publish date,
+    or that are expected to sit still out of season.
     """
     path = LASTGOOD_DIR / f"{sport}_{source}.csv"
     healthy = bool(rows) and len(rows) >= floor
@@ -996,6 +1032,16 @@ def guard_source(rows: list[dict], sport: str, source: str,
         note = _recovery_note(path)
         write_csv(path, rows, keys)
         _bank_stamp(path, "write")
+        # Opt-in: only sources that asked to be watched this way get a stamp,
+        # so the repo does not fill with sidecars nobody reads.
+        frozen = _content_stamp(path, rows) if content_stale_days else 0.0
+        if content_stale_days and frozen >= content_stale_days:
+            print(f"[STALE] {source}: {len(rows)} rows, but the numbers have "
+                  f"not moved in {frozen:.1f} days. The fetch works; the data "
+                  f"is frozen. Check whether the source is still being updated.")
+            return rows, {"source": source, "rows": len(rows), "stale": "YES",
+                          "age_days": round(frozen, 1),
+                          "note": f"answering, but unchanged for {frozen:.0f}d"}
         return rows, {"source": source, "rows": len(rows), "stale": "",
                       "age_days": "", "note": note}
 

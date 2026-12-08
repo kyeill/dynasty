@@ -30,8 +30,8 @@ Tony Pollard,TEN,28
 Zay Flowers,BAL,29
 Brock Bowers,LV,30
 Nico Collins,HOU,31
-Ashton Jeanty,LV,32
-Zach Charbonnet,SEA,33
+Zach Charbonnet,SEA,32
+Ashton Jeanty,LV,33
 Chris Olave,NO,34
 Brock Purdy,SF,35
 George Kittle,SF,36
@@ -208,12 +208,12 @@ Austin Ekeler,WAS,206
 Kenny Gainwell,TB,207
 David Njoku,LAC,208
 Houston Texans,HOU,209
-San Francisco 49ers,SF,210
-Ka'imi Fairbairn,HOU,211
+Los Angeles Rams,LAR,210
+Cam Little,JAC,211
 Emanuel Wilson,SEA,212
 Roman Wilson,PIT,213
 Brian Robinson Jr.,ATL,214
-Cam Little,JAC,215
+Ka'imi Fairbairn,HOU,215
 Kansas City Chiefs,KC,216
 Brandon Aubrey,DAL,217
 Kaleb Johnson,GB,218
@@ -222,7 +222,7 @@ Brian Thomas Jr.,JAC,220
 Bam Knight,ARI,221
 Sam Roush,CHI,222
 Dontayvion Wicks,PHI,223
-Tampa Bay Buccaneers,TB,224
+San Francisco 49ers,SF,224
 Kayshon Boutte,HOU,225
 Ty Johnson,BUF,226
 Darnell Mooney,NYG,227
@@ -230,14 +230,14 @@ Spencer Rattler,NO,228
 Will Reichard,MIN,229
 Evan McPherson,CIN,230
 Jaylen Wright,MIA,231
-Los Angeles Rams,LAR,232
+Tampa Bay Buccaneers,TB,232
 Quentin Johnston,LAC,233
 J.K. Dobbins,JAC,234
 Darnell Washington,PIT,235
 Rashid Shaheed,SEA,236
-Jason Myers,SEA,237
+Tyler Bass,BUF,237
 Eli Stowers,PHI,238
-Tyler Bass,BUF,239
+Jason Myers,SEA,239
 Isaac TeSlaa,DET,240
 Seth McGowan,IND,241
 Dohnte Meyers,CIN,242
@@ -275,11 +275,11 @@ Jack Endries,CIN,273
 Baltimore Ravens,BAL,274
 Kyle Williams,NE,275
 Tyjae Spears,TEN,276
-Wil Lutz,DEN,277
+Dominic Zvada,NYG,277
 Jalen McMillan,TB,278
 Nicholas Singleton,TEN,279
 Malik Willis,MIA,280
-Trey Smack,GB,281
+Wil Lutz,DEN,281
 Savion Williams,GB,282
 Ameer Abdullah,JAC,283
 Mason Rudolph,PIT,284
@@ -287,9 +287,9 @@ Andrei Iosivas,CIN,285
 Philadelphia Eagles,PHI,286
 Las Vegas Raiders,LV,287
 Noah Fant,NO,288
-Dominic Zvada,NYG,289
+Trey Smack,GB,289
 Andy Borregales,NE,290
-Washington Commanders,WAS,291
+Atlanta Falcons,ATL,291
 Kedon Slovis,ARI,292
 Nate Boerkircher,JAC,293
 Calvin Ridley,TEN,294
@@ -297,7 +297,7 @@ Andre Szmyt,CLE,295
 Chris Brooks,GB,296
 Kaytron Allen,MIA,297
 Mac Jones,SF,298
-Atlanta Falcons,ATL,299
+Washington Commanders,WAS,299
 Efton Chism III,NE,300
 Drake Maye,NE,301
 Roschon Johnson,CHI,302
@@ -349,14 +349,14 @@ Tez Johnson,TB,347
 Ja'Tavion Sanders,CAR,348
 Indianapolis Colts,IND,349
 Dallas Cowboys,DAL,350
-Harrison Butker,KC,351
+Tyler Loop,BAL,351
 George Holani,SEA,352
 Jalon Daniels,TB,353
 Emari Demercado,HOU,354
 CJ Donaldson,NO,355
 Tyreek Hill,FA,356
 Kendre Miller,DAL,357
-Tyler Loop,BAL,358
+Harrison Butker,KC,358
 Kyler Murray,MIN,359
 Drew Lock,SEA,360
 Tory Horton,SEA,361

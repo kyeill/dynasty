@@ -151,8 +151,12 @@ def run_sport(sport: str, args) -> int:
     status = []
     for name in list(parsed):
         sharp_drop_warning(parsed[name], sport, name)
+        # A source that publishes no date gets watched by its own content
+        # instead -- see guard_source's content_stale_days.
+        frozen_limit = int(cfg["sources"].get(name, {})
+                           .get("content_stale_days") or 0)
         parsed[name], st = guard_source(parsed[name], sport, name,
-                                        int(floors.get(name, 1)))
+                                        int(floors.get(name, 1)), frozen_limit)
         status.append(note_published(st, cfg))
     authority, st = guard_source(authority, sport, "authority",
                                  int(floors.get("authority", 1)))

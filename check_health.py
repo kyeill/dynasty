@@ -101,6 +101,22 @@ def check_staleness(sport: str, limit: int) -> list[str]:
     return problems
 
 
+def _retired_columns(sport: str) -> set[str]:
+    """Board columns belonging to sources that are switched off on purpose.
+
+    Each blended source contributes a `<name>_rank` column, so a source set to
+    `enabled: false` takes its column with it. KTC was stood down on
+    2026-12-08 and that is a deliberate act recorded in config -- the check
+    should read the config rather than assume every missing column is damage.
+    """
+    try:
+        sources = load_config(sport).get("sources", {})
+    except (OSError, ValueError):
+        return set()
+    return {f"{name}_rank" for name, c in sources.items()
+            if not c.get("enabled", True)}
+
+
 def check_structure(sport: str) -> list[str]:
     live = read_csv(OUTPUT_DIR / f"combined_rankings_{sport}.csv")
     if not live:
@@ -119,8 +135,17 @@ def check_structure(sport: str) -> list[str]:
             f"({100 * len(live) / len(prev):.0f}%). Below {floor} this is a "
             f"parser failing, not a source moving.")
 
+    retired = _retired_columns(sport)
     for col in prev[0]:
         if col not in live[0]:
+            # A column whose source was deliberately switched off is a decision,
+            # not a regression. Without this, retiring a source turns the build
+            # red for exactly one run -- and a red build that means nothing is
+            # how a red build that means something gets ignored.
+            if col in retired:
+                print(f"  {sport}: column {col!r} is gone because its source "
+                      f"is switched off in config -- expected, not a fault")
+                continue
             problems.append(f"{sport}: column {col!r} disappeared from the board")
             continue
         before, now = filled(prev, col), filled(live, col)

@@ -7,7 +7,7 @@ player names used by a chosen **naming authority**, with position and a
 ```bash
 python rankings.py --sport nba
 python rankings.py --sport all --cache
-python rankings.py --sport nfl --weights fp_dynasty=0.5,ktc=0.5
+python rankings.py --sport nfl --weights fp_dynasty=0.5,fantasycalc=0.5
 python rankings.py --sport nba --missing drop
 python rankings.py --sport nba --cache --inspect
 ```
@@ -69,7 +69,7 @@ Adding a sport means writing one module and one config. Nothing else changes.
 
 | | NBA | NFL | MLB |
 |---|---|---|---|
-| Blended | Hashtag dynasty 0.67 / keeper 0.33 | FantasyPros dynasty SF 0.67 / KeepTradeCut 0.33 | HarryKnowsBall 1.0 |
+| Blended | Hashtag dynasty 0.67 / keeper 0.33 | FantasyPros dynasty SF 0.67 / FantasyCalc 0.33 | HarryKnowsBall 1.0 |
 | Names | Yahoo league 667 | Yahoo league 101 (offense) | Fantrax league (JSON API) |
 | Current | FantasyPros points-Yahoo | FantasyPros half-PPR (superflex Jan–Sep, one-QB Oct–Dec) | FantasyPros Roto |
 
@@ -322,21 +322,97 @@ Both stand down when the authority is below its own `sanity_floor` — then it i
 broken rather than incomplete, `guard_source` is about to fall back to the
 last-good copy, and topping it up from the roster would only mask that.
 
-## KeepTradeCut: read `#ktc-players`, not "the next `[`"
+## A source can be stood down without being deleted
 
-On 2026-09-08 KTC moved its board out of an inline `var playersArray = [...]`
-into its own `<script type="application/json" id="ktc-players">` block; the
-inline code now just `JSON.parse`s that element. The old reader found the text
-`playersArray` and decoded the next `[` after it -- which, after the move, was
-`var oneQBPlayers = [...]`, a three-player start/sit widget. KTC went from 464
-players to 2 while the page was perfectly healthy.
+`enabled: false` on a source in `config/<sport>.json` takes it out of the run:
+not fetched, no status row, no staleness check, no board column. The reader
+stays in `sources_<sport>.py` and stays listed in its `READERS` map, so
+reviving it is one word in the config.
 
-The floor caught it and the board ran on its last-good copy for eight days, so
-nothing broke visibly -- but only the floor stood between that and a two-player
-column. The reader now takes the element by id, and only falls back to the
-inline form when the `[` belongs to `playersArray =` itself.
+That is where `ktc` now sits. The alternative -- deleting the reader -- throws
+away a working parser for a source that may well come back, and leaves nothing
+to explain why the column vanished. `check_health` reads the same flag, so a
+column that disappears because its source was switched off is reported as
+expected rather than as damage. Without that, retiring a source turns the build
+red for exactly one run, and a red build that means nothing is how a red build
+that means something gets ignored.
 
-Expect ~416 players: the block holds 500 entries, 84 of them draft picks.
+## FantasyCalc: a JSON API, and a format parameter worth distrusting
+
+`fantasycalc` replaced KTC on 2026-12-08. The page at `/dynasty-rankings`
+renders client-side and holds no data, so the reader calls the API the page
+itself calls:
+
+    https://api.fantasycalc.com/values/current?isDynasty=true&numQbs=2&numTeams=10&ppr=0.5
+
+No key, no session, no version token -- which is the whole reason it was chosen
+over fighting KTC's gate. Expect ~396 usable players: 420 entries, 24 of them
+draft picks arriving as position `PICK`, which fall out through
+`REAL_POSITIONS` with the kickers and defences.
+
+`numQbs=2` is the parameter that matters, and the one not to take on trust: a
+quietly-1QB board would read as perfectly healthy -- right row count, right
+names, plausible order -- while demoting every quarterback this superflex
+league values most. It is the same trap the FantasyPros `expect` guard exists
+for, so it gets the same treatment, measured rather than assumed:
+`expect_qbs_in_top_15` asserts that quarterbacks crowd the top. In superflex
+they land at 3, 6, 7, 11, 14; in a 1QB board the first is around 15 and the
+rest far below.
+
+`numTeams` and `ppr` are set to the league's 10-team half-PPR for honesty, not
+because the values turn on them -- nothing moves more than 7 places across
+10/12/14 teams or 0/0.5/1 PPR.
+
+### A source with no publish date is watched by its own content
+
+FantasyCalc sends no `Last-Modified` and carries no timestamp, so
+`published_stale_days` has nothing to read. `content_stale_days: 5` watches the
+payload instead: `guard_source` fingerprints the rows, remembers in a
+`.changed` sidecar when the fingerprint last moved, and fails the source if the
+numbers have not changed in that long.
+
+This catches the case neither other guard can see -- a source that answers
+happily forever with data that stopped being updated. A row-count floor cannot
+see it, and a self-reported date is exactly what misled us about KTC: that page
+stayed "healthy" and well-formed while serving an empty array. Content cannot
+lie about whether it moved.
+
+Sources that legitimately sit still simply do not opt in, which is why every
+MLB list is left at 0 -- they freeze from October to March by design.
+
+## KeepTradeCut: dormant since 2026-12-08
+
+**The board is no longer readable.** On 2026-11-23 KTC moved its data out of
+the page for the second time. The HTML now ships a literal `playersArray = []`
+plus a 500-entry list of player *ids*, and fetches the real board after load
+from `/dynasty-rankings/player-pool?v=<version>&sr=<schema>`, stamped with an
+`X-KTC-Players-Version` header and gated to same-origin credentialed requests.
+An ordinary request gets **403**. The page itself is fine; it is specifically
+automated reading that closed.
+
+The last good pull was 2026-11-23 17:58 UTC, 464 rows. Every run after it
+returned zero, the fallback carried the board for 15 days, and the health check
+went red on 2026-12-07 when the copy crossed `stale_fail_days`. That delay is
+the design working, not a bug -- but it means the failure started two weeks
+before the first red build.
+
+Two lessons kept from it:
+
+**An empty list is not a board.** The reader treated `[]` as a successful read,
+so `_ktc_players` returned it, no warning printed, and 26 consecutive runs
+reported only `live pull had 0` -- while the actual news was that the board had
+left the page. Falsy now means not-found, and the warning names the endpoint.
+
+**The `#ktc-players` lesson, from the first move.** On 2026-09-08 KTC moved the
+board out of an inline `var playersArray = [...]` into its own
+`<script type="application/json" id="ktc-players">` block. The old reader found
+the text `playersArray` and decoded the next `[` after it -- which, after the
+move, was `var oneQBPlayers = [...]`, a three-player start/sit widget. KTC went
+from 464 players to 2 while the page was perfectly healthy. The floor caught it
+and the board ran on its last-good copy for eight days, so nothing broke
+visibly -- but only the floor stood between that and a two-player column. The
+reader takes the element by id, and only falls back to the inline form when the
+`[` belongs to `playersArray =` itself.
 
 ## PitcherList: take the newest post that PARSES
 

@@ -9,12 +9,20 @@
         "ranking_type_name": "dynasty"
       }
     },
+    "fantasycalc": {
+      "url": "https://api.fantasycalc.com/values/current?isDynasty=true&numQbs=2&numTeams=10&ppr=0.5",
+      "weight": 0.33,
+      "content_stale_days": 5,
+      "expect_qbs_in_top_15": 3,
+      "note": "FantasyCalc dynasty values from real trades, via its public JSON API (no key). numQbs=2 is superflex, matched to the league; numTeams and ppr are set to the league's 10-team half-PPR but were measured not to matter (nothing moves >7 places across 10/12/14 teams or 0/0.5/1 PPR). It publishes no date, so content_stale_days watches the payload itself."
+    },
     "ktc": {
+      "enabled": false,
       "url": "https://keeptradecut.com/dynasty-rankings",
       "value_key": "superflexValues",
       "cache_hours": 12,
       "weight": 0.33,
-      "note": "KeepTradeCut crowd-sourced trade values; playersArray carries both formats"
+      "note": "DORMANT since 2026-12-08, kept rather than deleted in case it reopens. KeepTradeCut stopped shipping its board in the HTML on 2026-11-23: the page now holds an empty playersArray and fetches the real board from /dynasty-rankings/player-pool, which wants a same-origin credentialed request and answers 403 otherwise. The reader still works and is still tested; to revive, set enabled true here and drop fantasycalc's weight to suit."
     }
   },
   "name_authority": {
@@ -63,6 +71,7 @@
   "missing_policy": "penalty",
   "sanity_floor": {
     "fp_dynasty": 300,
+    "fantasycalc": 300,
     "ktc": 300,
     "authority": 200,
     "current": 10
