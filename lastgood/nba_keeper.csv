@@ -23,21 +23,21 @@ Caleb Wilson,CHI,PF,21
 AJ Dybantsa,WAS,SF,22
 Stephon Castle,SA,"PG,SG,SF",23
 Donovan Mitchell,CLE,"PG,SG",25
-LaMelo Ball,MIN,PG,26
-VJ Edgecombe,PHI,"PG,SG",27
+VJ Edgecombe,PHI,"PG,SG",26
+LaMelo Ball,MIN,PG,27
 Karl-Anthony Towns,NY,"PF,C",28
 Trey Murphy III,NO,"SG,SF",29
 Paolo Banchero,ORL,PF,30
 Brandon Miller,CHA,"SF,PF",31
-Jalen Brunson,NY,PG,32
-Alexandre Sarr,WAS,C,33
-Josh Giddey,CHI,"PG,SG",34
+Alexandre Sarr,WAS,C,32
+Jalen Brunson,NY,PG,33
+Josh Giddey,CHI,"PG,SG",35
 Kon Knueppel,CHA,"SG,SF",36
 Franz Wagner,ORL,"SF,PF",37
 Darryn Peterson,UTA,"PG,SG",38
-Austin Reaves,LAL,"PG,SG,SF",39
-Jalen Duren,DET,C,40
-Jaylen Brown,PHI,"SG,SF,PF",41
+Jalen Duren,DET,C,39
+Jaylen Brown,PHI,"SG,SF,PF",40
+Austin Reaves,LAL,"PG,SG,SF",41
 Devin Booker,PHO,"PG,SG",42
 Darius Acuff Jr.,SAC,PG,43
 Jamal Murray,DEN,PG,44
@@ -46,15 +46,15 @@ Walker Kessler,LAL,C,46
 Bam Adebayo,MIA,"PF,C",47
 Jalen Williams,OKC,"SF,PF",48
 Keyonte George,UTA,"PG,SG",50
-Donovan Clingan,POR,C,51
-Domantas Sabonis,SAC,"PF,C",52
-Darius Garland,LAC,PG,53
+Domantas Sabonis,SAC,"PF,C",51
+Darius Garland,LAC,PG,52
+Donovan Clingan,POR,C,53
 Ausar Thompson,DET,"SG,SF,PF",54
-Dyson Daniels,ATL,"SG,SF",55
-Trae Young,WAS,PG,56
-Jaren Jackson Jr.,UTA,"PF,C",57
-Lauri Markkanen,UTA,"SF,PF",58
-Kyshawn George,WAS,"SG,SF,PF",59
+Kyshawn George,WAS,"SG,SF,PF",55
+Dyson Daniels,ATL,"SG,SF",56
+Trae Young,WAS,PG,57
+Jaren Jackson Jr.,UTA,"PF,C",58
+Lauri Markkanen,UTA,"SF,PF",59
 Zach Edey,MEM,C,60
 Tyler Herro,MIL,"PG,SG",61
 Yaxel Lendeborg,GS,"SF,PF",62
@@ -68,21 +68,21 @@ Nickeil Alexander-Walker,ATL,"PG,SG",69
 Michael Porter Jr.,BKN,"SF,PF",70
 Jaden McDaniels,MIN,SF,71
 Kevin Durant,HOU,"SG,SF,PF",72
-Kel'el Ware,MIL,C,73
-Onyeka Okongwu,ATL,C,74
-Pascal Siakam,IND,"PF,C",75
-Ajay Mitchell,OKC,"PG,SG,SF",76
+Onyeka Okongwu,ATL,C,73
+Kel'el Ware,MIL,C,74
+Ajay Mitchell,OKC,"PG,SG,SF",75
+Pascal Siakam,IND,"PF,C",76
 Anthony Davis,WAS,"PF,C",77
 James Harden,CLE,"PG,SG",78
-Keaton Wagler,LAC,SG,79
-OG Anunoby,NY,"SF,PF",80
+OG Anunoby,NY,"SF,PF",79
+Keaton Wagler,LAC,SG,80
 Jeremiah Fears,NO,"PG,SG",81
 Derik Queen,NO,"PF,C",82
 Zion Williamson,NO,"PF,C",84
 Immanuel Quickley,TOR,"PG,SG",85
 Brayden Burries,MIL,"PG,SG",86
-Cason Wallace,OKC,"PG,SG,SF",87
-Kyrie Irving,DAL,"PG,SG",88
+Kyrie Irving,DAL,"PG,SG",87
+Cason Wallace,OKC,"PG,SG,SF",88
 Kawhi Leonard,TOR,"SG,SF,PF",89
 Naz Reid,CHA,"PF,C",90
 Mikel Brown Jr.,BKN,PG,91
@@ -94,74 +94,74 @@ Anthony Black,ORL,"PG,SG,SF",96
 Brandin Podziemski,GS,"PG,SG",97
 Jabari Smith Jr.,HOU,"PF,C",98
 Aday Mara,OKC,C,99
-Peyton Watson,CLE,"SF,PF",100
-Reed Sheppard,HOU,"PG,SG",101
+Reed Sheppard,HOU,"PG,SG",100
+Coby White,CHA,"PG,SG",101
 Jalen Suggs,ORL,"PG,SG",102
-Coby White,CHA,"PG,SG",103
-Julius Randle,BKN,PF,104
-Davion Mitchell,MIA,PG,105
-Ayo Dosunmu,MIN,"PG,SG",106
-Isaiah Hartenstein,OKC,C,108
-Joel Embiid,PHI,C,109
-Morez Johnson Jr.,DAL,PF,110
-Miles Bridges,PHO,PF,111
-Jonathan Kuminga,MIN,"SF,PF",112
-Brandon Ingram,LAC,"SG,SF,PF",113
-Joan Beringer,MIN,"PF,C",114
-Jarrett Allen,CLE,C,115
+Julius Randle,BKN,PF,103
+Davion Mitchell,MIA,PG,104
+Ayo Dosunmu,MIN,"PG,SG",105
+Peyton Watson,CLE,"SF,PF",106
+Isaiah Hartenstein,OKC,C,107
+Joel Embiid,PHI,C,108
+Morez Johnson Jr.,DAL,PF,109
+Miles Bridges,PHO,PF,110
+Jonathan Kuminga,MIN,"SF,PF",111
+Brandon Ingram,LAC,"SG,SF,PF",112
+Jarrett Allen,CLE,C,114
+Day'Ron Sharpe,BKN,C,115
 Jaime Jaquez Jr.,MIL,"SG,SF,PF",116
-Day'Ron Sharpe,BKN,C,117
-Paul George,BOS,"SF,PF",118
-RJ Barrett,TOR,"SG,SF,PF",119
-Devin Vassell,SA,"SG,SF",120
-Christian Braun,DEN,"SG,SF,PF",121
-Mikal Bridges,NY,"SF,PF",122
-Fred VanVleet,HOU,PG,123
+Paul George,BOS,"SF,PF",117
+RJ Barrett,TOR,"SG,SF,PF",118
+Ryan Rollins,MIL,"PG,SG",119
+Joan Beringer,MIN,"PF,C",120
+Devin Vassell,SA,"SG,SF",121
+Christian Braun,DEN,"SG,SF,PF",122
+Mikal Bridges,NY,"SF,PF",123
 Nicolas Claxton,CHI,C,124
-Egor Demin,BKN,"PG,SG",125
-Ryan Rollins,MIL,"PG,SG",126
-LeBron James,PHI,"SF,PF",127
-Keegan Murray,SAC,"SF,PF",128
+Fred VanVleet,HOU,PG,125
+Egor Demin,BKN,"PG,SG",126
+Keegan Murray,SAC,"SF,PF",127
+Damian Lillard,POR,PG,128
 Nate Ament,MIL,SF,129
 Moussa Diabaté,CHA,"PF,C",130
 Allen Graves,TOR,PF,131
 Payton Pritchard,BOS,PG,132
-Toumani Camara,POR,"SF,PF",133
-Damian Lillard,POR,PG,134
-Dejounte Murray,PHO,"PG,SG",135
-Khaman Maluach,PHO,C,136
-Shaedon Sharpe,POR,"PG,SG",137
-Jalen Green,NO,"SG,SF",138
-Derrick White,BOS,"PG,SG",139
-Scoot Henderson,POR,PG,140
-Pelle Larsson,MIA,"SG,SF",141
-Dereck Lively II,DAL,C,142
+LeBron James,PHI,"SF,PF",133
+Toumani Camara,POR,"SF,PF",134
+Khaman Maluach,PHO,C,135
+Shaedon Sharpe,POR,"PG,SG",136
+Jalen Green,NO,"SG,SF",137
+Derrick White,BOS,"PG,SG",138
+Scoot Henderson,POR,PG,139
+Dejounte Murray,PHO,"PG,SG",140
+Dereck Lively II,DAL,C,141
+Pelle Larsson,MIA,"SG,SF",142
 Neemias Queta,BOS,C,143
-Jared McCain,OKC,"PG,SG",148
-Yves Missi,NO,C,149
-Josh Hart,NY,"SG,SF",150
-John Collins,DET,"PF,C",151
-Zaccharie Risacher,DAL,"SF,PF",154
-Terrence Shannon Jr.,MIN,"SG,SF",155
-Maxime Raynaud,SAC,C,156
-Tre Johnson,WAS,"PG,SG,SF",157
+Daniss Jenkins,DET,"PG,SG",147
+Jared McCain,OKC,"PG,SG",149
+Yves Missi,NO,C,150
+Josh Hart,NY,"SG,SF",151
+John Collins,DET,"PF,C",152
+Zaccharie Risacher,DAL,"SF,PF",155
+Terrence Shannon Jr.,MIN,"SG,SF",156
+Maxime Raynaud,SAC,C,157
 Jaylen Wells,MEM,"SG,SF",158
 Collin Gillespie,PHO,"PG,SG",159
 Andrew Nembhard,IND,"PG,SG",160
 Aaron Nesmith,IND,"SG,SF",161
-Daniss Jenkins,DET,"PG,SG",162
-Yanic Konan Niederhauser,LAC,C,163
+Yanic Konan Niederhauser,LAC,C,162
+Tre Johnson,WAS,"PG,SG,SF",163
 Rui Hachimura,LAC,"SF,PF",164
 Tristan Da Silva,ORL,"SF,PF",165
-Hannes Steinbach,CHA,PF,166
-Zach LaVine,SAC,"PG,SG,SF",167
+Zach LaVine,SAC,"PG,SG,SF",166
+Hannes Steinbach,CHA,PF,167
 Mark Williams,PHO,C,168
 Noah Clowney,BKN,"PF,C",169
 Aaron Gordon,DEN,"PF,C",170
 Bilal Coulibaly,WAS,"SG,SF",171
 Kasparas Jakucionis,MIL,"PG,SG",172
-Cameron Carr,LAL,SG,173
-Christian Anderson,CHA,PG,174
+Christian Anderson,CHA,PG,173
+Cameron Carr,LAL,SG,174
 Tari Eason,HOU,"SG,SF,PF",175
 Rudy Gobert,MIN,C,176
 P.J. Washington,DAL,"PF,C",177
@@ -169,10 +169,10 @@ Ryan Kalkbrenner,CHA,C,178
 Wendell Carter Jr.,ORL,C,179
 Oso Ighodaro,PHO,C,180
 Jakob Poeltl,TOR,C,181
-Carter Bryant,SA,"SF,PF",182
+Grayson Allen,CHA,"SG,SF",182
 Dylan Cardwell,SAC,"PF,C",183
 Sergio de Larrea,DAL,PG,184
-Grayson Allen,CHA,"SG,SF",185
+Carter Bryant,SA,"SF,PF",185
 Daniel Gafford,DAL,C,186
 Andrew Wiggins,MIA,"SG,SF,PF",187
 Hugo González,BOS,"SG,SF",188
@@ -185,8 +185,8 @@ Justin Champagnie,WAS,"SF,PF",194
 Jaylon Tyson,CLE,"SG,SF,PF",195
 Dillon Brooks,PHO,"SF,PF",196
 Jimmy Butler,GS,"SF,PF",197
-Aaron Wiggins,ATL,"SG,SF",198
-Gui Santos,GS,"SF,PF",199
+Gui Santos,GS,"SF,PF",198
+Aaron Wiggins,ATL,"SG,SF",199
 Cam Spencer,MEM,"PG,SG",200
 Ja'Kobe Walter,TOR,"PG,SG",201
 Max Christie,DAL,"SG,SF",202
@@ -205,276 +205,276 @@ Isaiah Joe,DET,"SG,SF",215
 Robert Williams III,POR,C,216
 Rasheer Fleming,PHO,"PF,C",217
 Will Riley,WAS,"SF,PF",218
-Santi Aldama,DAL,PF,219
-Isaiah Stevens,SAC,PG,220
-Malik Monk,SAC,"PG,SG",221
-Leonard Miller,CHI,"SF,PF",222
-Collin Sexton,LAL,"PG,SG",223
-Dailyn Swain,CHI,SF,224
-Labaron Philon Jr.,PHI,PG,225
-Donte DiVincenzo,MIN,"SG,SF",226
+Dailyn Swain,CHI,SF,219
+Santi Aldama,DAL,PF,220
+Isaiah Stevens,SAC,PG,221
+Malik Monk,SAC,"PG,SG",222
+Leonard Miller,CHI,"SF,PF",223
+Collin Sexton,LAL,"PG,SG",224
+Donte DiVincenzo,MIN,"SG,SF",225
+Labaron Philon Jr.,PHI,PG,226
 Liam McNeeley,CHA,SF,227
 Jaylin Galloway,MIL,,228
 Deandre Ayton,WAS,C,229
 CJ McCollum,ATL,"PG,SG",230
-Jalen Smith,CHI,"PF,C",231
-Danny Wolf,BKN,"PF,C",233
-Meleek Thomas,CLE,SG,234
-Isaiah Evans,MIN,SG,235
-Thomas Sorber,OKC,C,236
+Jalen Smith,CHI,"PF,C",232
+Meleek Thomas,CLE,SG,233
+Danny Wolf,BKN,"PF,C",234
+Thomas Sorber,OKC,C,235
+Isaiah Evans,MIN,SG,236
 Obi Toppin,IND,"SF,PF",237
 Jordan Miller,LAC,"SG,SF",238
 Justin Edwards,PHI,"SF,PF",239
-Reece Beekman,WAS,PG,240
-Kobe Sanders,LAC,"SG,SF",241
-Spencer Jones,DEN,"SF,PF",242
-De'Anthony Melton,GS,"PG,SG",243
-Bryce Hopkins,DEN,SF,244
-Bennett Stirtz,OKC,PG,245
-Tobias Harris,SA,PF,246
-Jamaree Bouyea,PHO,PG,247
+Kobe Sanders,LAC,"SG,SF",240
+Spencer Jones,DEN,"SF,PF",241
+De'Anthony Melton,GS,"PG,SG",242
+Bryce Hopkins,DEN,SF,243
+Tobias Harris,SA,PF,244
+Jamaree Bouyea,PHO,PG,245
+Bennett Stirtz,OKC,PG,246
+Malcolm Hill,NO,,247
 Cameron Johnson,DEN,"SF,PF",248
-Malcolm Hill,NO,,249
+Jordan Poole,NO,"PG,SG",249
 Chris Cenac Jr.,BOS,PF,250
-Jordan Poole,NO,"PG,SG",251
-Mouhamed Gueye,ATL,"PF,C",252
-Alex Ducas,OKC,,253
-Tosan Evbuomwan,CHA,"SF,PF",254
+Tosan Evbuomwan,CHA,"SF,PF",251
+Reece Beekman,WAS,PG,252
+Mouhamed Gueye,ATL,"PF,C",253
+Alex Ducas,OKC,,254
 Javonte Green,DET,"SG,SF",255
 Jamison Battle,TOR,"SF,PF",256
 Zuby Ejiofor,ATL,PF,257
-Jalen Bridges,PHO,SF,258
-Nikola Topic,OKC,PG,259
-Cam Whitmore,DEN,"SF,PF",260
-Braxton Key,GS,"SF,PF",261
-Ernest Udeh Jr.,CLE,C,262
-Richie Saunders,MEM,SG,263
-Dillon Mitchell,BOS,PF,264
-Maliq Brown,SA,SF,265
+Maliq Brown,SA,SF,258
+Jalen Bridges,PHO,SF,259
+Nikola Topic,OKC,PG,260
+Cam Whitmore,DEN,"SF,PF",261
+Braxton Key,GS,"SF,PF",262
+Ernest Udeh Jr.,CLE,C,263
+Richie Saunders,MEM,SG,264
+Dillon Mitchell,BOS,PF,265
 Alex O'Connell,NY,,266
 Leaky Black,SAC,"SF,PF",267
 Jazian Gortman,DAL,,268
-Taelon Peter,SA,,269
-Noa Essengue,CHI,PF,270
-Johni Broome,MIN,C,271
-Trey Alexander,UTA,"PG,SG",272
-Ulrich Chomche,TOR,C,273
-Sion James,CHA,"SG,SF",274
-Nique Clifford,OKC,"SG,SF",275
-Anton Watson,NY,,276
-Blake Hinson,UTA,,277
-Mason Jones,SAC,"SG,SF",278
-Jase Richardson,ORL,"PG,SG",279
-Malique Lewis,MIL,PF,280
-Otega Oweh,OKC,SG,281
-Myron Gardner,MIA,"SG,SF",282
+Blake Hinson,UTA,,269
+Taelon Peter,SA,,270
+Noa Essengue,CHI,PF,271
+Johni Broome,MIN,C,272
+Malique Lewis,MIL,PF,273
+Trey Alexander,UTA,"PG,SG",274
+Ulrich Chomche,TOR,C,275
+Sion James,CHA,"SG,SF",276
+Nique Clifford,OKC,"SG,SF",277
+Anton Watson,NY,,278
+Mason Jones,SAC,"SG,SF",279
+Jase Richardson,ORL,"PG,SG",280
+Joshua Jefferson,BKN,PF,281
+Otega Oweh,OKC,SG,282
 Cody Williams,MIN,"SG,SF",283
-Otto Porter Jr.,FA,"SG,SF",284
-Kevin Porter Jr.,ORL,"PG,SG",285
-Jesse Edwards,MIN,C,286
-Tristan Vukcevic,WAS,C,287
-Justin Minaya,POR,"SG,SF",288
-Joshua Jefferson,BKN,PF,289
-Graham Ike,GS,PF,290
-Walter Clayton Jr.,DAL,"PG,SG",291
-Alijah Martin,TOR,"PG,SG",292
-Gradey Dick,LAC,"SG,SF",293
-Taylor Hendricks,MEM,"PF,C",294
-Ron Harper Jr.,BOS,SF,295
-Sam Hauser,BOS,"SF,PF",296
-Chimezie Metu,FA,"PF,C",297
-Jae Crowder,SAC,"SF,PF",298
-Doug McDermott,SAC,"SF,PF",299
-Ron Holland II,DET,"SF,PF",300
-Drake Powell,BKN,"PG,SG",301
-Ryan Nembhard,DEN,PG,302
-Drew Peterson,CHA,,303
-Tarris Reed Jr.,SA,C,304
-Isaiah Crawford,HOU,,305
-Sharife Cooper,WAS,PG,306
-Lindy Waters III,SA,"SG,SF",307
-Kevin Knox II,GS,SF,308
-Kobi Simmons,FA,PG,309
-Saben Lee,FA,PG,310
-Moussa Cisse,DAL,C,311
+Jesse Edwards,MIN,C,284
+Tristan Vukcevic,WAS,C,285
+Gradey Dick,LAC,"SG,SF",286
+Justin Minaya,POR,"SG,SF",287
+Kevin Porter Jr.,ORL,"PG,SG",288
+Otto Porter Jr.,FA,"SG,SF",289
+Myron Gardner,MIA,"SG,SF",290
+Alijah Martin,TOR,"PG,SG",291
+Graham Ike,GS,PF,292
+Jae Crowder,SAC,"SF,PF",293
+Chimezie Metu,FA,"PF,C",294
+Taylor Hendricks,MEM,"PF,C",295
+Ron Harper Jr.,BOS,SF,296
+Sam Hauser,BOS,"SF,PF",297
+Doug McDermott,SAC,"SF,PF",298
+Walter Clayton Jr.,DAL,"PG,SG",299
+Ryan Nembhard,DEN,PG,300
+Drew Peterson,CHA,,301
+Isaiah Crawford,HOU,,302
+Sharife Cooper,WAS,PG,303
+Drake Powell,BKN,"PG,SG",304
+Tarris Reed Jr.,SA,C,305
+Kevin Knox II,GS,SF,306
+Kobi Simmons,FA,PG,307
+Lindy Waters III,SA,"SG,SF",308
+Ron Holland II,DET,"SF,PF",309
+Christian Koloko,NO,C,310
+Saben Lee,FA,PG,311
 Micah Peavy,OKC,"SF,PF",312
-DJ Steward,CHI,,313
-Jeff Dowtin Jr.,PHI,"PG,SG",314
-Colin Castleton,ORL,"PF,C",315
-Ryan Conwell,MIA,SG,316
+Moussa Cisse,DAL,C,313
+DJ Steward,CHI,,314
+Jeff Dowtin Jr.,PHI,"PG,SG",315
+Colin Castleton,ORL,"PF,C",316
 Elijah Harkless,DET,"PG,SG",317
-Khem Birch,FA,C,318
-Joe Harris,FA,"SG,SF",319
-Christian Koloko,NO,C,320
-AJ Johnson,NO,"PG,SG",321
-Thanasis Antetokounmpo,MIL,PF,322
-Bradley Beal,LAC,"SG,SF",323
-Justin Holiday,FA,"SG,SF",324
-Max Fiedler,PHI,,325
-Chris Youngblood,POR,SG,326
+Chris Youngblood,POR,SG,318
+Ryan Conwell,MIA,SG,319
+Joe Harris,FA,"SG,SF",320
+Thanasis Antetokounmpo,MIL,PF,321
+Bradley Beal,LAC,"SG,SF",322
+Khem Birch,FA,C,323
+Furkan Korkmaz,FA,"SG,SF",324
+Joshua Primo,FA,SG,325
+AJ Johnson,NO,"PG,SG",326
 Jack Kayil,NY,SG,327
-Baba Miller,LAC,PF,328
+Max Fiedler,PHI,,328
 Tolu Smith,DET,,329
-Furkan Korkmaz,FA,"SG,SF",330
+Baba Miller,LAC,PF,330
 Cam Christie,LAC,"SG,SF",331
 Adam Flagler,SAC,,332
 Hunter Tyson,BKN,PF,333
-Joshua Primo,FA,SG,334
-N'Faly Dante,ATL,C,335
+Justin Holiday,FA,"SG,SF",334
+Hamidou Diallo,FA,SG,335
 Adem Bona,PHI,C,336
-Hamidou Diallo,FA,SG,337
-Hunter Sallis,PHI,,338
-Koa Peat,PHO,PF,339
-Mohamed Diawara,NY,PF,340
-Noah Penda,ORL,"SF,PF",341
-Mark Armstrong,BKN,,342
-Tristan Enaruna,CLE,,343
-Alex Fudge,DAL,,344
-Jacob Toppin,ATL,,345
-Bruno Fernando,TOR,C,346
-Darius Bazley,FA,PF,347
-Tristen Newton,HOU,"SG,SF",348
-Josh Christopher,MIA,"PG,SG",349
-Malachi Flynn,SA,PG,350
-Mac McClung,CHI,"PG,SG",351
-Tidjane Salaun,CHA,"PF,C",352
-Chris Livingston,CLE,SF,353
-Brice Sensabaugh,UTA,"SG,SF,PF",354
-Tristan Thompson,CLE,C,355
-D.J. Carton,TOR,,356
-Oscar Tshiebwe,HOU,"PF,C",357
-Emanuel Miller,SA,,358
-Malevy Leons,GS,PF,359
+Mac McClung,CHI,"PG,SG",337
+Koa Peat,PHO,PF,338
+Mark Armstrong,BKN,,339
+Hunter Sallis,PHI,,340
+Mohamed Diawara,NY,PF,341
+Noah Penda,ORL,"SF,PF",342
+Alex Fudge,DAL,,343
+Jacob Toppin,ATL,,344
+Malachi Flynn,SA,PG,345
+Keshad Johnson,MIA,"SF,PF",346
+Chris Livingston,CLE,SF,347
+Bruno Fernando,TOR,C,348
+Darius Bazley,FA,PF,349
+Montrezl Harrell,FA,C,350
+Nikola Vucevic,ORL,C,351
+Brice Sensabaugh,UTA,"SG,SF,PF",352
+N'Faly Dante,ATL,C,353
+Tristen Newton,HOU,"SG,SF",354
+Josh Christopher,MIA,"PG,SG",355
+Pat Spencer,PHO,"PG,SG",356
+D.J. Carton,TOR,,357
+Oscar Tshiebwe,HOU,"PF,C",358
+Tristan Enaruna,CLE,,359
 Yang Hansen,POR,C,360
 Brooks Barnhizer,OKC,,361
 Asa Newell,ATL,"PF,C",362
-Javon Small,MEM,"PG,SG",363
-Hunter Dickinson,NO,,364
-Chris Mañon,LAL,,365
-Tyler Bilodeau,BKN,PF,366
-Mark Sears,MIL,,367
-Tyler Wahl,MIN,,368
-Branden Carlson,POR,C,369
-Pat Spencer,PHO,"PG,SG",370
-Nikola Vucevic,ORL,C,371
-Victor Oladipo,FA,"PG,SG",372
-Nate Williams,GS,SF,373
-Keshad Johnson,MIA,"SF,PF",374
-Brandon Boston Jr,NO,SG,375
-Kevon Harris,HOU,SG,376
-Brandon Williams,GS,PG,377
-Montrezl Harrell,FA,C,378
-Robin Lopez,FA,C,379
+Hunter Dickinson,NO,,363
+Chris Mañon,LAL,,364
+Tyler Bilodeau,BKN,PF,365
+Mark Sears,MIL,,366
+Emanuel Miller,SA,,367
+Malevy Leons,GS,PF,368
+Tyler Wahl,MIN,,369
+Branden Carlson,POR,C,370
+Brandon Boston Jr,NO,SG,371
+Brandon Williams,GS,PG,372
+Tidjane Salaun,CHA,"PF,C",373
+Nate Williams,GS,SF,374
+Victor Oladipo,FA,"PG,SG",375
+Jusuf Nurkic,UTA,C,376
+Tristan Thompson,CLE,C,377
+Robin Lopez,FA,C,378
+Kevon Harris,HOU,SG,379
 Pete Nance,MIL,"SF,PF",380
-Tyrese Proctor,CLE,"PG,SG",381
-Emanuel Sharp,SAC,SG,382
-Jaylen Martin,WAS,,383
-David Duke Jr.,SA,,384
-Jaden Ivey,CHI,"PG,SG",385
+Javon Small,MEM,"PG,SG",381
+Tyrese Proctor,CLE,"PG,SG",382
+David Duke Jr.,SA,,383
+Jaylen Martin,WAS,,384
+Emanuel Sharp,SAC,SG,385
 R.J. Hampton,FA,"PG,SG",386
-Theo Maledon,FA,PG,387
-Jordan Hawkins,CHI,"SG,SF",388
+Jaden Ivey,CHI,"PG,SG",387
+Theo Maledon,FA,PG,388
 Nate Hinton,HOU,"SG,SF",389
-Daeqwon Plowden,SAC,"SG,SF",390
-Jaylin Williams,DEN,,391
-RayJ Dennis,ATL,PG,392
-Bruce Thornton,HOU,PG,393
-Aaron Nkrumah,DEN,SG,394
-Jordan Nwora,FA,"SF,PF",395
-Isaiah Todd,FA,"PF,C",396
-Miles McBride,NY,"PG,SG",397
-Cam Thomas,UTA,"PG,SG",398
-Nikola Jovic,MIA,"PF,C",399
-Kobe Bufkin,UTA,"PG,SG",400
-Antonio Reeves,CHA,"SG,SF",401
-Isaiah Roby,FA,"PF,C",402
-Dylan Windler,FA,SF,403
-Braden Smith,IND,PG,404
-Samkelo Cele,NY,,405
-Patrick Williams,CHI,"SF,PF",406
-Duane Washington Jr.,FA,SG,407
-Evan Fournier,FA,"SG,SF",408
-Tyrese Martin,PHI,"SG,SF",409
-Boo Buie,NY,,410
-Max Abmas,UTA,,411
-Marcus Domask,CHI,,412
-Jamir Watkins,WAS,"SG,SF",413
-Vsevolod Ishchenko,DAL,PG,414
-Oshae Brissett,PHI,"SF,PF",415
-Juan Toscano-Anderson,FA,SF,416
-Nikola Djurisic,ATL,SF,417
+Aaron Nkrumah,DEN,SG,390
+Bruce Thornton,HOU,PG,391
+Daeqwon Plowden,SAC,"SG,SF",392
+Jaylin Williams,DEN,,393
+RayJ Dennis,ATL,PG,394
+Isaiah Todd,FA,"PF,C",395
+Jordan Hawkins,CHI,"SG,SF",396
+Kobe Bufkin,UTA,"PG,SG",397
+Antonio Reeves,CHA,"SG,SF",398
+Miles McBride,NY,"PG,SG",399
+Cam Thomas,UTA,"PG,SG",400
+Jordan Nwora,FA,"SF,PF",401
+Nikola Jovic,MIA,"PF,C",402
+Isaiah Roby,FA,"PF,C",403
+Dylan Windler,FA,SF,404
+Braden Smith,IND,PG,405
+Samkelo Cele,NY,,406
+Patrick Williams,CHI,"SF,PF",407
+Duane Washington Jr.,FA,SG,408
+Evan Fournier,FA,"SG,SF",409
+Tyrese Martin,PHI,"SG,SF",410
+Boo Buie,NY,,411
+Max Abmas,UTA,,412
+Marcus Domask,CHI,,413
+Jamir Watkins,WAS,"SG,SF",414
+Vsevolod Ishchenko,DAL,PG,415
+Oshae Brissett,PHI,"SF,PF",416
+Juan Toscano-Anderson,FA,SF,417
 Julian Phillips,HOU,"SF,PF",418
-Trevelin Queen,ORL,"SG,SF",419
-Mitchell Robinson,BOS,C,420
-Thaddeus Young,FA,"PF,C",421
-DaRon Holmes II,DEN,"PF,C",422
-Amari Williams,BOS,,423
-Xavier Johnson,DAL,,424
-Rob Dillingham,CHI,"PG,SG",425
-Ricky Council IV,ORL,"SG,SF",426
+Nikola Djurisic,ATL,SF,419
+Trevelin Queen,ORL,"SG,SF",420
+Mitchell Robinson,BOS,C,421
+Thaddeus Young,FA,"PF,C",422
+DaRon Holmes II,DEN,"PF,C",423
+Rob Dillingham,CHI,"PG,SG",424
+Amari Williams,BOS,,425
+Xavier Johnson,DAL,,426
 Mark Mitchell,DEN,SF,427
 Felix Okpara,WAS,PF,428
-Miles Kelly,DAL,,429
-Wendell Moore Jr.,DET,"SG,SF",430
-DeMar DeRozan,DEN,"SF,PF",431
-Danuel House Jr.,FA,SF,432
-Svi Mykhailiuk,UTA,"SG,SF",433
-De'Andre Hunter,SAC,"SF,PF",434
-Jusuf Nurkic,UTA,C,435
-Clint Capela,HOU,C,436
-Luke Kennard,PHO,"SG,SF",437
-GG Jackson II,MEM,"SF,PF,C",438
-Stanley Umude,SA,SG,439
-Dalton Knecht,NY,"SG,SF",440
-Moses Moody,GS,"SG,SF,PF",441
+Ricky Council IV,ORL,"SG,SF",429
+DeMar DeRozan,DEN,"SF,PF",430
+Svi Mykhailiuk,UTA,"SG,SF",431
+De'Andre Hunter,SAC,"SF,PF",432
+Miles Kelly,DAL,,433
+Wendell Moore Jr.,DET,"SG,SF",434
+GG Jackson II,MEM,"SF,PF,C",435
+Stanley Umude,SA,SG,436
+Dalton Knecht,NY,"SG,SF",437
+Luke Kennard,PHO,"SG,SF",438
+Clint Capela,HOU,C,439
+Moses Moody,GS,"SG,SF,PF",440
+Ben Saraf,BKN,SG,441
 Tre Donaldson,MIA,PG,442
 Tyler Nickel,NY,SF,443
-Ben Saraf,BKN,SG,444
-Melvin Ajinca,DAL,SF,445
-Devin Carter,BOS,"PG,SG",446
+Paul Reed,DET,"PF,C",444
+Devin Carter,BOS,"PG,SG",445
+Melvin Ajinca,DAL,SF,446
 Keon Ellis,BKN,"SG,SF",447
 Kendall Brown,IND,SF,448
-Eugene Omoruyi,MIN,"SF,PF",449
-Jrue Holiday,POR,"PG,SG",450
-Seth Lundy,LAC,SF,451
-Luke Travers,CLE,SF,452
-Armando Bacot,MEM,,453
-Damian Jones,FA,C,454
+Jrue Holiday,POR,"PG,SG",449
+Seth Lundy,LAC,SF,450
+Luke Travers,CLE,SF,451
+Armando Bacot,MEM,,452
+Damian Jones,FA,C,453
+Trendon Watford,NO,PF,454
 James Johnson,IND,PF,455
-Trendon Watford,NO,PF,456
-Quincy Guerrier,TOR,,457
-Reggie Bullock,FA,"SF,PF",458
+Quincy Guerrier,TOR,,456
+Chaz Lanier,DET,SG,457
+Alex Karaban,SAC,SF,458
 Jerami Grant,MEM,"SF,PF",459
-Vince Williams Jr.,UTA,"PG,SG",460
-Jalen Wilson,ATL,"SF,PF",461
-Gabe McGlothan,BOS,,462
-Chaz Lanier,DET,SG,463
-Alex Karaban,SAC,SF,464
-Josh Oduro,NO,,465
-Tre Jones,CHI,"PG,SG",466
-Kristaps Porzingis,GS,C,467
-Adou Thiero,LAL,"SF,PF",468
-Trevon Scott,BKN,SF,469
-Tyrese Samuel,PHO,,470
+Reggie Bullock,FA,"SF,PF",460
+Vince Williams Jr.,UTA,"PG,SG",461
+Jalen Wilson,ATL,"SF,PF",462
+Gabe McGlothan,BOS,,463
+Josh Oduro,NO,,464
+Tre Jones,CHI,"PG,SG",465
+Adou Thiero,LAL,"SF,PF",466
+Trevon Scott,BKN,SF,467
+Tyrese Samuel,PHO,,468
+Kristaps Porzingis,GS,C,469
+Danuel House Jr.,FA,SF,470
 Cole Swider,DET,SF,471
-Trayce Jackson-Davis,TOR,C,472
-D'Angelo Russell,MEM,"PG,SG",473
+Kevin McCullar Jr.,TOR,"SF,PF",472
+Tobi Lawal,DAL,PF,473
 Jermaine Samuels Jr.,HOU,,474
-Tobi Lawal,DAL,PF,475
-Ja'Kobi Gillespie,SA,PG,476
-Craig Porter Jr.,CLE,"PG,SG",477
-Kevin McCullar Jr.,TOR,"SF,PF",478
+Trayce Jackson-Davis,TOR,C,475
+D'Angelo Russell,MEM,"PG,SG",476
+Terry Rozier,MIA,PG,477
+Craig Porter Jr.,CLE,"PG,SG",478
 Trentyn Flowers,CHI,,479
-Terry Rozier,MIA,PG,480
-Danny Green,FA,SG,481
-Paul Reed,DET,"PF,C",482
-Usman Garuba,FA,"PF,C",483
-Jared Butler,PHO,"PG,SG",484
+Danny Green,FA,SG,480
+Ja'Kobi Gillespie,SA,PG,481
+Usman Garuba,FA,"PF,C",482
+Jared Butler,PHO,"PG,SG",483
+Eugene Omoruyi,MIN,"SF,PF",484
 Aaron Estrada,DET,,485
 Baylor Scheierman,BOS,"SG,SF",486
 Danilo Gallinari,FA,SF,487
-Guerschon Yabusele,CHI,"PF,C",488
-Jeremy Sochan,POR,"PF,C",489
+Jeremy Sochan,POR,"PF,C",488
+Guerschon Yabusele,CHI,"PF,C",489
 Bismack Biyombo,SA,C,490
 Mamadi Diakite,PHO,PF,491
 Koby Brea,PHO,SG,492
@@ -486,24 +486,24 @@ Keon Johnson,BKN,"PG,SG",497
 Keaton Wallace,ATL,PG,498
 Nick Boyd,GS,PG,499
 KJ Jones II,BKN,,500
-Lonzo Ball,UTA,"PG,SG",501
+Jonathan Mogbo,SAC,"PF,C",501
 Nerlens Noel,FA,C,502
-Jonathan Mogbo,SAC,"PF,C",503
-Vít Krejcí,POR,"SG,SF",504
-JaVale McGee,FA,C,505
-Keisei Tominaga,IND,,506
+Lonzo Ball,UTA,"PG,SG",503
+JaVale McGee,FA,C,504
+Keisei Tominaga,IND,,505
+Vít Krejcí,POR,"SG,SF",506
 Jamal Shead,TOR,PG,507
 Tyler Kolek,NY,"PG,SG",508
 Michael Ajayi,CHA,SF,509
-Ryan Dunn,PHO,"SF,PF",510
-Luguentz Dort,ATL,"SG,SF",511
-Frank Ntilikina,FA,PG,512
+Luguentz Dort,ATL,"SG,SF",510
+Frank Ntilikina,FA,PG,511
+Ryan Dunn,PHO,"SF,PF",512
 Jahmir Young,MIA,,513
-Gary Trent Jr.,MIL,"SG,SF",514
-Armel Traore,LAL,,515
-Jack McVeigh,HOU,,516
-Johnny Furphy,IND,"SG,SF",517
-Tre Mann,WAS,"PG,SG",518
+Armel Traore,LAL,,514
+Gary Trent Jr.,MIL,"SG,SF",515
+Johnny Furphy,IND,"SG,SF",516
+Tre Mann,WAS,"PG,SG",517
+Jack McVeigh,HOU,,518
 James Bouknight,FA,SG,519
 Josh Green,UTA,"SG,SF",520
 Karlo Matkovic,NO,"PF,C",521
@@ -514,8 +514,8 @@ Jason Preston,UTA,PG,525
 Quinten Post,MEM,C,526
 Keldon Johnson,SA,"SF,PF",527
 Tyus Jones,DEN,PG,528
-Isaiah Jackson,LAC,C,529
-Bogdan Bogdanovic,HOU,"PG,SG,SF",530
+Bogdan Bogdanovic,HOU,"PG,SG,SF",529
+Isaiah Jackson,LAC,C,530
 Bobi Klintman,DET,PF,531
 Josiah-Jordan James,IND,,532
 Cody Zeller,HOU,C,533
@@ -538,16 +538,16 @@ Quentin Grimes,LAL,"SG,SF",549
 A.J. Lawson,TOR,"SG,SF",550
 Tyler Smith,DAL,PF,551
 Seth Curry,GS,"PG,SG",552
-PJ Hall,CHA,C,553
-Dillon Jones,NY,SF,554
-Nick Richards,MIA,C,555
-Johnny Juzang,MIN,"SG,SF",556
-Caris LeVert,MIL,"SG,SF",557
-Nicolas Batum,LAC,"SF,PF",558
-Jabari Walker,PHI,PF,559
+Nicolas Batum,LAC,"SF,PF",553
+Caris LeVert,MIL,"SG,SF",554
+PJ Hall,CHA,C,555
+Dillon Jones,NY,SF,556
+Nick Richards,MIA,C,557
+Jabari Walker,PHI,PF,558
+Johnny Juzang,MIN,"SG,SF",559
 Jonathan Isaac,ORL,"PF,C",560
-Vlatko Cancar,DEN,"PF,C",561
-Zeke Nnaji,DEN,"PF,C",562
+Zeke Nnaji,DEN,"PF,C",561
+Vlatko Cancar,DEN,"PF,C",562
 Kevin Love,UTA,"PF,C",563
 Sandro Mamukelashvili,LAL,"PF,C",564
 Ariel Hukporti,PHI,C,565
@@ -558,24 +558,24 @@ Cody Martin,IND,"SG,SF",569
 Monte Morris,IND,"PG,SG",570
 Maxwell Lewis,BKN,"SG,SF",571
 Blake Wesley,LAC,"PG,SG",572
-David Jones,SA,SG,573
-Trey Jemison,TOR,"PF,C",574
+Trey Jemison,TOR,"PF,C",573
+David Jones,SA,SG,574
 Ousmane Dieng,MIL,"SF,PF",575
-Dean Wade,PHI,"SF,PF",576
-Dwight Powell,DAL,C,577
-Zach Collins,CHI,C,578
-Aaron Holiday,HOU,PG,579
+Zach Collins,CHI,C,576
+Dean Wade,PHI,"SF,PF",577
+Dwight Powell,DAL,C,578
+Khris Middleton,WAS,"SF,PF",579
 Duop Reath,PHO,"PF,C",580
-Khris Middleton,WAS,"SF,PF",581
+Aaron Holiday,HOU,PG,581
 Dru Smith,MIA,"PG,SG",582
 Cameron Payne,PHI,"PG,SG",583
 EJ Liddell,BKN,"PF,C",584
-Joe Ingles,MIN,"SF,PF",585
-Dalano Banton,BOS,"PG,SG",586
-Kai Jones,DAL,C,587
+Dalano Banton,BOS,"PG,SG",585
+Joe Ingles,MIN,"SF,PF",586
+Kevin Huerter,DET,"SG,SF",587
 Juan Nunez,SA,PG,588
 Buddy Boeheim,OKC,SF,589
-Kevin Huerter,DET,"SG,SF",590
+Kai Jones,DAL,C,590
 JD Davison,ORL,"PG,SG",591
 Dominick Barlow,PHI,"PF,C",592
 Alex Len,LAL,C,593
@@ -589,13 +589,13 @@ Cory Joseph,ORL,PG,600
 Luka Garza,BOS,C,601
 Andre Drummond,NY,C,602
 Bronny James,LAL,"PG,SG",603
-AJ Griffin,HOU,"SF,PF",604
-Dario Saric,DET,"PF,C",605
-Amir Coffey,PHO,"SG,SF",606
-Sam Merrill,CLE,"SG,SF",607
-P.J. Tucker,NY,PF,608
-Draymond Green,GS,"PF,C",609
-Garrison Mathews,ATL,"SG,SF",610
+Sam Merrill,CLE,"SG,SF",604
+AJ Griffin,HOU,"SF,PF",605
+Dario Saric,DET,"PF,C",606
+P.J. Tucker,NY,PF,607
+Amir Coffey,PHO,"SG,SF",608
+Garrison Mathews,ATL,"SG,SF",609
+Draymond Green,GS,"PF,C",610
 Jeff Green,HOU,"PF,C",611
 Reggie Jackson,PHI,"PG,SG",612
 Taj Gibson,MEM,C,613
@@ -610,23 +610,23 @@ Jordan Clarkson,NY,"SG,SF",621
 Markelle Fultz,SAC,"PG,SG",622
 Saddiq Bey,NO,"SF,PF",623
 Bryce McGowens,NO,"SG,SF",624
-Precious Achiuwa,SAC,"PF,C",625
-Buddy Hield,CHI,"SG,SF",626
+Buddy Hield,CHI,"SG,SF",625
+Precious Achiuwa,SAC,"PF,C",626
 Jonas Valanciunas,DEN,C,627
 DeAndre Jordan,NO,C,628
 Terance Mann,BKN,"SG,SF",629
 Damion Lee,PHO,"SG,SF",630
 Nick Smith Jr.,LAL,"PG,SG",631
 Bruce Brown,NY,"PG,SG",632
-Kelly Oubre Jr.,IND,"SF,PF",633
-Marcus Smart,HOU,"PG,SG",634
-Isaac Okoro,CHI,"SG,SF",635
-Dariq Whitehead,MEM,PF,636
-Boogie Ellis,SAC,,637
-Ziaire Williams,LAL,"SG,SF",638
-Brandon Clarke,MEM,"PF,C",639
-Derrick Jones Jr.,LAC,"SF,PF",640
-Naji Marshall,DAL,"SG,SF,PF",641
+Isaac Okoro,CHI,"SG,SF",633
+Dariq Whitehead,MEM,PF,634
+Boogie Ellis,SAC,,635
+Marcus Smart,HOU,"PG,SG",636
+Derrick Jones Jr.,LAC,"SF,PF",637
+Brandon Clarke,MEM,"PF,C",638
+Ziaire Williams,LAL,"SG,SF",639
+Naji Marshall,DAL,"SG,SF,PF",640
+Kelly Oubre Jr.,IND,"SF,PF",641
 Brook Lopez,LAC,C,642
 Daniel Theis,NO,C,643
 James Wiseman,NY,C,644
@@ -644,15 +644,15 @@ Jarred Vanderbilt,LAL,"PF,C",655
 Klay Thompson,MIA,"SG,SF",656
 Dennis Schröder,CHA,"PG,SG",657
 Malaki Branham,ORL,"SG,SF",658
-Jett Howard,DAL,"SG,SF",659
-Josh Minott,BKN,"SF,PF",660
+Duncan Robinson,DET,"SG,SF",659
+Jett Howard,DAL,"SG,SF",660
 Malcolm Brogdon,WAS,"PG,SG",661
-Jaden Springer,NO,SG,662
-Malik Beasley,DET,"SG,SF",663
-Chris Paul,TOR,PG,664
-Ochai Agbaji,NY,"SG,SF",665
-Ben Simmons,SAC,PG,666
-Duncan Robinson,DET,"SG,SF",667
+Josh Minott,BKN,"SF,PF",662
+Jaden Springer,NO,SG,663
+Malik Beasley,DET,"SG,SF",664
+Chris Paul,TOR,PG,665
+Ochai Agbaji,NY,"SG,SF",666
+Ben Simmons,SAC,PG,667
 Caleb Houstan,NO,SF,668
 Dalen Terry,GS,"SG,SF",669
 Dorian Finney-Smith,ATL,"SF,PF",670
@@ -670,81 +670,81 @@ T.J. McConnell,IND,PG,681
 Mike Muscala,FA,"PF,C",682
 Mike Conley,BOS,PG,683
 Larry Nance Jr.,IND,"PF,C",684
-Jalen McDaniels,NO,"SF,PF",685
-David Roddy,DEN,"SF,PF",686
-Royce O'Neale,CHA,"SF,PF",687
+David Roddy,DEN,"SF,PF",685
+Royce O'Neale,CHA,"SF,PF",686
+Jalen McDaniels,NO,"SF,PF",687
 Thomas Bryant,CLE,C,688
-Keita Bates-Diop,NY,"SF,PF",689
-Jose Alvarado,NY,PG,690
-Dennis Smith Jr.,FA,PG,691
-Johnny Davis,MEM,"SG,SF",692
+Jose Alvarado,NY,PG,689
+Keita Bates-Diop,NY,"SF,PF",690
+Johnny Davis,MEM,"SG,SF",691
+Spencer Dinwiddie,CHA,"PG,SG",692
 Eric Gordon,MEM,"SG,SF",693
-Spencer Dinwiddie,CHA,"PG,SG",694
-Al Horford,GS,"PF,C",695
+Al Horford,GS,"PF,C",694
+Andre Jackson Jr.,TOR,"SG,SF",695
 JT Thor,WAS,PF,696
 Yuta Watanabe,FA,"SF,PF",697
 Harrison Barnes,SA,PF,698
-Andre Jackson Jr.,TOR,"SG,SF",699
-Jock Landale,ATL,C,700
-Jericho Sims,MIL,"PF,C",701
-Kyle Lowry,PHI,PG,702
-Drew Eubanks,NY,C,703
-Christian Wood,LAL,"PF,C",704
-Kris Dunn,LAC,"PG,SG",705
-Wesley Matthews,FA,SG,706
+Jock Landale,ATL,C,699
+Jericho Sims,MIL,"PF,C",700
+Kyle Lowry,PHI,PG,701
+Drew Eubanks,NY,C,702
+Kris Dunn,LAC,"PG,SG",703
+Wesley Matthews,FA,SG,704
+Christian Wood,LAL,"PF,C",705
+Colby Jones,DET,"SG,SF",706
 Jevon Carter,ORL,"PG,SG",707
 Bojan Bogdanovic,BKN,"SF,PF",708
-Colby Jones,DET,"SG,SF",709
-Pat Connaughton,CHA,"SG,SF",710
-Kenyon Martin Jr.,UTA,SF,711
-Killian Hayes,SAC,"PG,SG",712
-Mo Bamba,UTA,C,713
-Mason Plumlee,SAC,C,714
+Mason Plumlee,SAC,C,709
+Kenyon Martin Jr.,UTA,SF,710
+Killian Hayes,SAC,"PG,SG",711
+Mo Bamba,UTA,C,712
+Dennis Smith Jr.,FA,PG,713
+Pat Connaughton,CHA,"SG,SF",714
 Jalen Hood-Schifino,PHI,"SG,SF",715
-Ishmail Wainright,FA,"SF,PF",716
-TyTy Washington Jr.,LAC,"PG,SG",717
-Jaylin Williams,OKC,"PF,C",718
-Kenneth Lofton Jr.,CHI,"PF,C",719
+Kenneth Lofton Jr.,CHI,"PF,C",716
+Ishmail Wainright,FA,"SF,PF",717
+TyTy Washington Jr.,LAC,"PG,SG",718
+Jaylin Williams,OKC,"PF,C",719
 Isaiah Mobley,FA,"SF,PF",720
 Dante Exum,WAS,"PG,SG",721
 Patrick Baldwin Jr.,SAC,PF,722
-Gordon Hayward,FA,"SF,PF",723
-Delon Wright,NY,"PG,SG",724
-Maxi Kleber,LAL,"PF,C",725
+Delon Wright,NY,"PG,SG",723
+Maxi Kleber,LAL,"PF,C",724
+Bol Bol,PHO,"PF,C",725
 Jae'Sean Tate,HOU,"SG,SF,PF",726
-Bol Bol,PHO,"PF,C",727
-AJ Green,MIL,"PG,SG,SF",728
-Kobe Brown,IND,"SF,PF",729
+Gordon Hayward,FA,"SF,PF",727
+Richaun Holmes,WAS,C,728
+John Konchar,NY,"SG,SF",729
 Charles Bassey,GS,C,730
-John Konchar,NY,"SG,SF",731
-Richaun Holmes,WAS,C,732
-Isaiah Livers,PHO,"SF,PF",733
+Isaiah Livers,PHO,"SF,PF",731
+AJ Green,MIL,"PG,SG,SF",732
+Kobe Brown,IND,"SF,PF",733
 Olivier-Maxence Prosper,MEM,"SF,PF,C",734
-Emoni Bates,CLE,"SG,SF",735
-Jalen Slawson,IND,"SF,PF",736
-Chris Duarte,CHI,SG,737
-Tim Hardaway Jr.,MIA,"SG,SF",738
-Gabe Vincent,SAC,"PG,SG",739
-Lonnie Walker IV,DEN,SG,740
-Xavier Tillman Sr.,POR,"PF,C",741
-Marcus Morris Sr.,NY,"PF,C",742
-Kira Lewis Jr,FA,"PG,SG",743
-MarJon Beauchamp,PHI,"SG,SF",744
-Aleksandar Vezenkov,FA,"SF,PF",745
-Jalen Pickett,LAC,"PG,SG",746
-Simone Fontecchio,MIA,"SF,PF",747
-Haywood Highsmith,PHO,"SF,PF",748
-Admiral Schofield,FA,"SF,PF",749
-Ömer Yurtseven,GS,C,750
+Jalen Slawson,IND,"SF,PF",735
+Chris Duarte,CHI,SG,736
+Xavier Tillman Sr.,POR,"PF,C",737
+Gabe Vincent,SAC,"PG,SG",738
+Lonnie Walker IV,DEN,SG,739
+Tim Hardaway Jr.,MIA,"SG,SF",740
+Kira Lewis Jr,FA,"PG,SG",741
+Emoni Bates,CLE,"SG,SF",742
+Marcus Morris Sr.,NY,"PF,C",743
+Haywood Highsmith,PHO,"SF,PF",744
+Jalen Pickett,LAC,"PG,SG",745
+Simone Fontecchio,MIA,"SF,PF",746
+MarJon Beauchamp,PHI,"SG,SF",747
+Aleksandar Vezenkov,FA,"SF,PF",748
+Ömer Yurtseven,GS,C,749
+Admiral Schofield,FA,"SF,PF",750
 Nassir Little,MIA,"SF,PF",751
 Aleksej Pokuševski,FA,"PF,C",752
 Kevon Looney,LAL,"PF,C",753
-Cedi Osman,FA,"SF,PF",754
-Orlando Robinson,ORL,C,755
+Orlando Robinson,ORL,C,754
+Cedi Osman,FA,"SF,PF",755
 Gary Payton II,GS,"SG,SF",756
 Jordan McLaughlin,SA,"PG,SG",757
-Shake Milton,LAL,"PG,SG",758
-Jordan Goodwin,PHO,"PG,SG",759
+Jordan Goodwin,PHO,"PG,SG",758
+Shake Milton,LAL,"PG,SG",759
 Alec Burks,MIA,"SG,SF",760
 Kenrich Williams,OKC,"PF,C",761
 Kessler Edwards,DEN,"PF,C",762
