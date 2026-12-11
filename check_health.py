@@ -56,6 +56,11 @@ MIN_ROWS_FRACTION = 0.80
 WAS_POPULATED = 0.50
 NOW_EMPTY = 0.20
 
+# How empty a REFERENCE column has to get before it fails rather than
+# warns. A thin new season (MLB 2027 opened at 17%) is the calendar; a
+# page serving almost nothing is a broken URL, and that still goes red.
+REFERENCE_DEAD = 0.05
+
 DEFAULT_STALE_FAIL_DAYS = 14
 
 
@@ -101,6 +106,30 @@ def check_staleness(sport: str, limit: int) -> list[str]:
     return problems
 
 
+def _reference_columns(sport: str) -> set[str]:
+    """Columns that are published for reference and never order the board.
+
+    `current_rank`/`current_value` and the `extra_ranks` columns sit beside the
+    ranking rather than inside it, and they legitimately thin out or stop: the
+    MLB rest-of-season list freezes when the season does, and every FantasyPros
+    list rolls over to a new year with only a handful of experts on it.
+
+    note_published already refuses to raise staleness for them, and
+    check_regression already leaves them out, both for this exact reason. This
+    is the third place that reasoning belongs -- on 2026-12-11 FantasyPros
+    rolled MLB to 2027 (305 players, 2 experts, down from 1605), the board's
+    current_rank went 66% -> 17% populated, and the build went red over the
+    calendar. A build that cries wolf once a year per sport teaches you to
+    ignore it in the year it is right.
+    """
+    cols = {"current_rank", "current_value"}
+    try:
+        extra = load_config(sport).get("extra_ranks", {}) or {}
+    except (OSError, ValueError):
+        extra = {}
+    return cols | {f"{name}_rank" for name in extra}
+
+
 def _retired_columns(sport: str) -> set[str]:
     """Board columns belonging to sources that are switched off on purpose.
 
@@ -136,6 +165,7 @@ def check_structure(sport: str) -> list[str]:
             f"parser failing, not a source moving.")
 
     retired = _retired_columns(sport)
+    reference = _reference_columns(sport)
     for col in prev[0]:
         if col not in live[0]:
             # A column whose source was deliberately switched off is a decision,
@@ -150,6 +180,17 @@ def check_structure(sport: str) -> list[str]:
             continue
         before, now = filled(prev, col), filled(live, col)
         if before >= WAS_POPULATED and now < NOW_EMPTY:
+            # A reference column thinning out is usually the calendar, not a
+            # fault -- so say so loudly and stay green. It still FAILS when the
+            # column is effectively gone, which is what a wrong URL looks like:
+            # NBA's current rank once came back with 1 player and 0 experts.
+            if col in reference and now >= REFERENCE_DEAD:
+                print(f"  {sport}: reference column {col!r} thinned from "
+                      f"{100 * before:.0f}% to {100 * now:.0f}% populated. "
+                      f"This column never orders the board and legitimately "
+                      f"thins at a season rollover -- reporting, not failing. "
+                      f"Check it in the Sheet if it does not refill.")
+                continue
             problems.append(
                 f"{sport}: column {col!r} went from {100 * before:.0f}% "
                 f"populated to {100 * now:.0f}%. Something upstream of it "
