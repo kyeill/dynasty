@@ -156,11 +156,41 @@ jobs:
           # run. Left uncommitted, every Actions run would start with no
           # fallback and the whole mechanism would be local-only.
           git add -A output lastgood
-          if git diff --cached --quiet; then
+          mine=$(git diff --cached --name-only)
+          if [ -z "$mine" ]; then
             echo "nothing changed today"
-          else
+            exit 0
+          fi
+
+          # A REJECTED PUSH IS NOT A FAILED RUN (his call 2026-12-10: "I just
+          # don't want failure notifications if nothing actually failed"). A
+          # bare `git push` is rejected whenever ANY commit lands while this
+          # was running -- someone pushing code, or another run finishing --
+          # and that turned work that had entirely succeeded into a failure
+          # notification. games-history hit the same thing from the other
+          # direction on 10 December and k-money and standings already guard
+          # against it.
+          #
+          # So: note which files this run actually wrote, then put them on
+          # top of whatever main holds now and push that. Staging only this
+          # run's own files is what keeps it from reverting anything else
+          # that landed meanwhile, and starting from main's tree means there
+          # is no merge to conflict -- the two failure modes between them.
+          for try in 1 2 3; do
+            git fetch origin main
+            git reset -q FETCH_HEAD
+            echo "$mine" | tr '\n' '\0' | xargs -0 -r git add -A -- || true
+            if git diff --cached --quiet; then
+              echo "another run already banked this refresh"
+              exit 0
+            fi
             # [skip ci] matters: without it this push retriggers the workflow,
             # which commits again, forever.
             git commit -m "Refresh: $(TZ=America/New_York date +%F) [skip ci]"
-            git push
-          fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "main moved while this ran -- putting the refresh on top of it"
+          done
+          echo "pushed under three times -- giving up"
+          exit 1
