@@ -1180,13 +1180,13 @@ Tayler Saucedo,SEA,RP,03qx9
 Sam Huff,SF,C,041tq
 Daz Cameron,BAL/MIL,OF,02zg5
 Richard Lovelady,TOR/MIN/NYM,RP,041w0
-Nick Hernandez,HOU,P,041ue
+Nick Hernandez,HOU,RP,041ue
 Carlos Rodriguez,MIL,SP,05yf9
 Luken Baker,STL/LAD,1B,04069
 Jared Shuster,CHW/ATH,RP,05jp2
 Kendall Graveman,ARI,RP,031c2
 Endy Rodriguez,PIT,"C,1B",0529l
-Michael Darrell-Hicks,LAA,SP,0664r
+Michael Darrell-Hicks,LAA,RP,0664r
 Dugan Darnell,COL,RP,06ofp
 Victor Mederos,LAA,SP,05jrb
 Bryan Hoeing,SD,RP,05156
@@ -1422,7 +1422,7 @@ Luis Campusano,SD,C,04eep
 Jon Singleton,HOU/NYM,1B,01srk
 Michael Mercado,PHI,RP,04eeq
 David Banuelos,BAL,C,04eh1
-Triston McKenzie,CLE,SP,03pon
+Triston McKenzie,CLE,RP,03pon
 Grayson Rodriguez,BAL,SP,04pko
 Shane McClanahan,TB,SP,04mlt
 Andrew Painter,PHI,SP,05r3i
@@ -2322,7 +2322,7 @@ Cade Smith,NYY,SP,06f15
 Ronny Cruz,CHC/WSH,SS,06o8q
 Isaiah Lowe,SD,RP,06586
 Keyner Martinez,SF,SP,06ut2
-Jackson Nezuh,HOU,RP,06dlx
+Jackson Nezuh,HOU,SP,06dlx
 Gabriel Rodriguez,CLE,SS,06jgx
 Yohanfer Santana,MIA,SP,06c2z
 Wuilfredo Antunez,CLE,OF,061yx
@@ -2457,7 +2457,7 @@ Esmil Valencia,HOU/MIA,OF,066mr
 Jakob Christian,SF,OF,06qi6
 Garrett Ramsey,BOS,SP,066jc
 Guillermo Rodriguez,CHW,SS,066qe
-Tahnaj Thomas,PIT,SP,04tlx
+Tahnaj Thomas,PIT,RP,04tlx
 Yasmil Bucce,BAL,"C,1B",060p1
 Conner Capel,ATL,OF,041sb
 Eruviel Castillo,BAL,SS,05xzk
@@ -2664,7 +2664,7 @@ Kannon Kemp,SD,SP,06fzh
 Chris Newell,LAD,OF,05jws
 Caden Powell,HOU,3B,06pq6
 Jose Riera,CLE,SS,06s9y
-Javier Rivas,PIT,"3B,SS",05ity
+Javier Rivas,CHC,"3B,SS",05ity
 Jared Sundstrom,SEA,OF,06gjf
 Walbert Urena,LAA,SP,0629b
 Patrick Wisdom,SEA,"1B,3B",02mws
@@ -2677,7 +2677,7 @@ Patrick Forbes,ARI,SP,06roe
 Hayden Juenger,TOR,RP,05xsv
 Michael Knorr,HOU,RP,0630a
 Kevin Kopps,SD,RP,05tow
-Tommy Mace,CLE,SP,04ely
+Tommy Mace,CLE,RP,04ely
 Adonis Medina,SEA/PHI,RP,03rrh
 Yorfran Medina,LAD,1B,06c34
 Jose Paulino,MIA,SP,06jfo
@@ -3413,7 +3413,7 @@ Jeremy Rivas,(N/A),SS,05iyh
 Tony Ruiz,KC,OF,066mi
 Yohendry Sanchez,SF,C,06ic9
 Teddy Sharkey,BAL,RP,06fqs
-Travis Smith,MIL,SP,06kkd
+Travis Smith,MIL,RP,06kkd
 Casey Steward,PHI,SP,06hnb
 Terrell Tatum,CHW,OF,05yhh
 Andrew Velazquez,NYY,"2B,SS,OF",02n0e
@@ -3719,7 +3719,7 @@ Victor Santos,STL,RP,04uwo
 Kohl Simas,CHW,SP,060wb
 Liam Simon,SF,RP,0648h
 Tommy Specht,TEX,OF,05ycm
-Nic Swanson,HOU,SP,06ghi
+Nic Swanson,HOU,RP,06ghi
 Julio Teheran,(N/A),SP,01cih
 Yoel Tejeda,WSH,SP,067yl
 J.D. Thompson,MIL,SP,06r4c
@@ -4514,7 +4514,7 @@ Austin Smith,ATL/COL,RP,067xp
 Kirby Snead,PHI,RP,041vf
 Carlos Tavera,BAL,RP,05y73
 Blake Taylor,(N/A),RP,03116
-Yereny Teus,TB,SP,06hzh
+Yereny Teus,TB,RP,06hzh
 Blake Townsend,PIT,SP,05ilp
 Michael Turner,CHW,"C,1B",066cv
 Fidel Ulloa,COL,RP,06pqa
@@ -4689,7 +4689,7 @@ Bryce McGowan,COL,RP,05y68
 Mason McGwire,CHC,SP,05zdb
 Ben McLaughlin,ARI,3B,06que
 Justin Meis,PIT,RP,05yng
-Alvaro Mejias,BOS,RP,05xzy
+Alvaro Mejias,BOS,SP,05xzy
 Alejandro Melean,(N/A),RP,04nkc
 Julio Mendez,MIA,SP,0620i
 Wyatt Mills,BOS/LAD,RP,0420t
@@ -4726,7 +4726,7 @@ Luis Ramirez,TEX,RP,05zy9
 Manni Ramirez,TEX,OF,06k80
 Nick Ramirez,(N/A),RP,026mp
 Ronald Ramirez,DET,SS,06owd
-Jackson Rees,TOR,SP,04y7y
+Jackson Rees,TOR,RP,04y7y
 Luis Reyes,CIN,1B,05rk7
 Dario Reynoso,SF,SS,06uw7
 Heriberto Rincon,NYM,OF,06aki
@@ -5212,7 +5212,7 @@ Kashon Conliffe,SD,OF,061tl
 Yan Contreras,(N/A),SS,05197
 Bjay Cooke,ATH,SS,06r3x
 Luis Corobo,MIL,C,06o0n
-Danis Correa,ATH,RP,04yua
+Danis Correa,ATH,SP,04yua
 Harold Cortijo,(N/A),P,04eng
 Jack Crowder,BAL,RP,06quc
 Adanson Cruz,(N/A),OF,04z2s
@@ -5395,7 +5395,7 @@ Adriander Mejia,BAL,C,06kul
 Yorberto Mejicano,(N/A),1B,05ykz
 Leandy Mella,NYM,SS,06lwf
 Antonio Menendez,TB,RP,05ynz
-Ernesto Mercedes,NYM,RP,06kzd
+Ernesto Mercedes,NYM,SP,06kzd
 Victor Mesia,(N/A),C,05gsh
 Ben Metzinger,(N/A),1B,06499
 Kendal Meza,SEA,RP,06ag7
@@ -5439,7 +5439,7 @@ Victor Pena,KC,RP,066t7
 Nick Peoples,WSH,OF,06583
 Eduardo Perez,HOU,OF,06aku
 Erigaldi Perez,CLE,SP,06aq1
-Javier Perez,HOU,RP,06kzb
+Javier Perez,HOU,SP,06kzb
 Michael Perez,ARI,C,02btc
 Robert Perez,MIA,OF,061rg
 Kamdyn Perry,TEX,SP,06hq0
@@ -5507,7 +5507,7 @@ Tyler Samaniego,PIT,SP,05yay
 Jose Sanabria,SD,"2B,3B",060x4
 Edwin Sanchez,LAD,1B,06p5x
 Enixon Sanchez,NYY,SP,06ky5
-Juan Sanchez,(N/A),RP,04z9n
+Juan Sanchez,ATL,RP,04z9n
 Donny Sands,(N/A),C,03qnj
 Debby Santana,(N/A),3B,04f0m
 Dominic Scheffler,CIN,RP,06akt
@@ -5523,7 +5523,7 @@ Jose Serrano,CIN,1B,05rzk
 Jacob Sharp,TOR,C,06hoj
 Evan Shawver,COL,RP,05tzk
 Wooyeoul Shin,TB,1B,06hs0
-Aaron Shortridge,PIT,RP,04pqc
+Aaron Shortridge,NYM,RP,04pqc
 Magneuris Sierra,ATL,OF,03h8n
 Phillip Sikes,BOS,OF,05y6u
 Franchely Silverio,HOU,3B,06kgn
@@ -5533,7 +5533,7 @@ Nate Snead,LAA,SP,06ywn
 Jared Solomon,(N/A),RP,04el5
 Tommy Sommer,CHW,SP,05yc0
 Juarlin Soto,TOR,SS,06j8p
-Nolan Sparks,STL,SP,06qtc
+Nolan Sparks,STL,RP,06qtc
 Jared Spencer,TOR,SP,06ydp
 Jared Sprague-Lott,ATH,3B,06qty
 Josh Springer,TEX,C,06qn6
@@ -5624,7 +5624,7 @@ Tayler Aguilar,COL,OF,066b0
 Dony Aguilera,CIN,RP,06qyb
 Hyun Min Ahn,(N/A),OF,06uv7
 Allen Ajoti,LAD,C,06r7x
-Max Alba,DET,SP,0665o
+Max Alba,DET,RP,0665o
 Albert Alberto,(N/A),OF,06mef
 Damian Alcala,TB,RP,06l0s
 Henniel Alcala,CHC,C,06rip
@@ -5802,7 +5802,7 @@ Darnel Collins,KC,1B,05ubz
 Caden Connor,CHW,OF,06ho8
 Nick Conte,KC,RP,06ql0
 Everett Cooper III,WSH,SS,0657w
-Riley Cooper,BAL,SP,06hw3
+Riley Cooper,BAL,RP,06hw3
 Carlos Cordero,ATL,SS,06c3u
 Jimmy Cordero,(N/A),RP,03pdy
 Eccel Correa,BAL,RP,06c4y
@@ -5984,7 +5984,7 @@ Frederik Jimenez,BOS,1B,06c7d
 Yorfran John,CLE,SS,060yq
 Brett Johnson,(N/A),OF,066cz
 Justin Johnson,KC,SS,06dqu
-Kyle Johnson,TB,SP,06l2p
+Kyle Johnson,TB,P,06l2p
 Luke Johnson,WSH,RP,06qv4
 Marques Johnson,SF,RP,065v4
 Preston Johnson,BAL,SP,0658c
@@ -6140,7 +6140,7 @@ Engel Paulino,MIL,OF,06mv6
 Rafy Peguero,LAD,OF,06kle
 Carlos Pelegrin,DET,OF,05rkm
 CD Pelham,ATH,RP,03dwk
-Carlos Pena,(N/A),RP,05j8m
+Carlos Pena,LAD,SP,05j8m
 Ricardo Pena,MIN,C,066oo
 Sandro Pereira,HOU,2B,06cew
 Angel Perez,CLE,RP,06rlr
@@ -6280,7 +6280,7 @@ Andres Torres,TB,C,06mv1
 River Town,KC,OF,05yhk
 Hayden Travinski,HOU,C,06uh2
 Nick Trogrlic-Iverson,STL,RP,04pyq
-Derek True,HOU,SP,06hoh
+Derek True,HOU,RP,06hoh
 Keduar Trujillo,HOU,C,066pq
 Gionti Turner,(N/A),2B,04vni
 Tyresse Turner,CLE,SS,0657s
@@ -7050,7 +7050,7 @@ Jason Matthews,CHW,SS,06taf
 Tommy McCollum,PHI,RP,068vt
 Morgan McCullough,(N/A),"2B,SS",051gn
 Drew McDaniel,CHW,SP,0662w
-LJ McDonough,ATL,RP,06gj2
+LJ McDonough,ATL,SP,06gj2
 Max McGwire,ATH,1B,05zd8
 John McHenry,WSH,SS,0669k
 Dalton McIntyre,ATL,OF,06qof
@@ -7362,7 +7362,7 @@ Brady Rose,NYY,SP,06hvb
 Zion Rose,KC,OF,06mpx
 Shawn Ross,PIT,C,068xz
 Ethan Routzahn,SD,RP,060q1
-Aaron Rozek,MIN,RP,05ya7
+Aaron Rozek,MIN,SP,05ya7
 Mike Ruff,(N/A),P,0518a
 Agustin Ruiz,MIN,OF,04c0v
 Cesar Ruiz,(N/A),RP,05ymc
@@ -7446,7 +7446,7 @@ Jackson Steensma,SEA,SP,06z3m
 Kevin Stevens,NYY,RP,066as
 Will Stevens,TB,RP,06htg
 Travis Sthele,WSH,SP,06gun
-Cole Stokes,SF,SP,06ig6
+Cole Stokes,SF,RP,06ig6
 Jacob Stretch,BAL,RP,06pue
 Austin Strickland,SF,RP,06fqg
 Baron Stuart,NYY,RP,066ar
@@ -7454,7 +7454,7 @@ Cole Stupp,(N/A),RP,066lt
 Wilson Suarez,TB,1B,06hsq
 Beau Sulser,(N/A),SP,04ekm
 Junior Suriel,LAA,OF,06tzu
-Tyler Switalski,SF,RP,06qqy
+Tyler Switalski,SF,SP,06qqy
 Logan Tabeling,LAD,SP,06qji
 Enmanuel Talavera,CIN,SP,06fu5
 Roiber Talavera,SEA,RP,06ajz
@@ -8056,7 +8056,7 @@ Dakota Donovan,(N/A),P,051ch
 Liam Doolan,LAD,SP,0664q
 Manuel Dos Passos,ATL,C,06rj9
 Terence Doston,(N/A),OF,051h9
-Luke Dotson,ARI,SP,06z13
+Luke Dotson,ARI,RP,06z13
 Christian Doty,(N/A),SS,060io
 Ty Doucette,CIN,1B,06za1
 Kevin Dowdell,LAA/WSH,RP,06hh7
@@ -8142,7 +8142,7 @@ Daniel Federman,BAL,RP,06bmz
 Diego Felix,COL,OF,06c3b
 Kendry Feliz,MIA,SS,066o0
 Mervin Fell,ARI,SP,06ugu
-Connor Fenlong,KC,SP,06hhe
+Connor Fenlong,KC,RP,06hhe
 Ilvin Fernandez,(N/A),SS,052fv
 Jesus Fernandez,ATH,SS,06hf8
 Richard Fernandez,ATH,RP,06lta
@@ -8263,7 +8263,7 @@ Cole Gilley,PHI,RP,07034
 Hayden Gilliland,TOR,C,06qj6
 Jason Gilman,BOS,SP,06yyk
 Landon Ginn,CHC,RP,06h1q
-Joe Glassey,BAL,SP,06qez
+Joe Glassey,BAL,RP,06qez
 Peyton Glavine,WSH,RP,06uh0
 Robbie Glendinning,BAL,SS,060hr
 Seung Min Go,(N/A),2B,06rs9
@@ -8568,7 +8568,7 @@ Malakhi Knight,(N/A),OF,05rce
 Sam Knowlton,ARI,RP,06h1w
 Connor Knox,CHC,SP,070d2
 Collin Kober,(N/A),RP,05ng1
-Ian Koenig,SD,RP,066aa
+Ian Koenig,SD,SP,066aa
 Will Koger,SD,RP,0701m
 Taylor Kohlwey,(N/A),OF,0423t
 Adam Kolarek,(N/A),RP,02hky
@@ -8765,7 +8765,7 @@ Daniel Martinez,(N/A),SP,04q3u
 Eric Martinez,MIL,C,06rho
 Felix Martinez,(N/A),RP,06sui
 Frank Martinez,TEX,RP,06bl4
-Jack Martinez,ARI,RP,06z00
+Jack Martinez,ARI,SP,06z00
 Jose Martinez,(N/A),SP,05r3h
 Jose Martinez,NYY,RP,06s3o
 Juan Martinez,CIN,SP,06u6p
@@ -9221,7 +9221,7 @@ Danny Portel,NYM,RP,06rto
 Roilan Portuondo,PIT,RP,06v60
 Owen Pote,CIN,SP,06uxh
 Logan Poteet,CHC,C,070d1
-Nick Potter,HOU,RP,06zfo
+Nick Potter,HOU,SP,06zfo
 Peyton Powell,TOR,3B,06qj9
 Walker Powell,CHC,SP,06421
 Santiago Prado,PHI,3B,06rl0
@@ -9561,7 +9561,7 @@ Boston Smith,WSH,C,06yxm
 Brayden Smith,BAL,2B,070cx
 Carter Smith,(N/A),SS,05u9m
 Chad Smith,(N/A),RP,05rd5
-Darien Smith,SF,RP,06umx
+Darien Smith,SF,SP,06umx
 Derrick Smith,COL,RP,06zah
 Grant Smith,(N/A),SS,06nkn
 Kolten Smith,MIN,RP,06qwu
