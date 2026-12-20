@@ -530,6 +530,14 @@ things that never happen legitimately:
 - a board **collapsing** -- under 80% of yesterday's rows, or a column going
   from over half populated to under a fifth
 
+The column rule has one exception. The reference columns (`current_rank`,
+`current_value`, the extra ranks) never order the board, and they thin out
+legitimately when a source rolls its list to next season: on 2026-12-11
+FantasyPros' MLB list went from 1,605 players to 305 and `current_rank` from 66%
+to 17% populated. So a reference column thinning is reported and the run stays
+green. It still fails below 5% (`REFERENCE_DEAD`), which is what a broken URL
+looks like.
+
 It runs before the commit, so `git show HEAD:` is still yesterday's board, and
 failing does **not** stop the commit: a degraded board is still worth
 publishing, it just should not be published quietly.
