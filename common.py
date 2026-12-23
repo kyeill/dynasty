@@ -480,6 +480,16 @@ def with_label(name, label) -> str:
     return f"{plain} ({label})" if label else plain
 
 
+def same_first_name(a: str, b: str) -> bool:
+    """Could two keys with one surname and one initial be the same man?
+
+    'g'/'giannis' (shortened) and 'nic'/'nicolas' (nickname) could. 'braelon'
+    and 'brandon' are two people, whatever their initials say.
+    """
+    x, y = a.split()[0], b.split()[0]
+    return x.startswith(y) or y.startswith(x)
+
+
 def build_resolver(auth: dict):
     """Map a source's (key, team, pos) onto the authority's uid for that player.
 
@@ -490,7 +500,14 @@ def build_resolver(auth: dict):
       3. exact key + pos    -- when team cannot settle it either
       4. first-initial      -- Yahoo shortens the first name when two players
                                share a surname ('G. Antetokounmpo') and uses
-                               nicknames ('Alex Sarr', 'Nic Claxton')
+                               nicknames ('Alex Sarr', 'Nic Claxton'). The
+                               first names must also fit each other: on
+                               2026-12-21 Yahoo's list came back without
+                               Braelon Allen, and Brandon Allen was given his
+                               rankings. A nickname that does not fit (Jake
+                               for Jacob) goes in aliases-<sport>.csv; a
+                               shared team proves nothing (Kendall and Kobe
+                               Brown)
       5. space-less         -- exported CSVs lose the space ('JoshAllen')
 
     A pass only counts when it lands on exactly one player. OKC rosters both
@@ -536,7 +553,9 @@ def build_resolver(auth: dict):
             return None  # ambiguous -- report it rather than guess
         ik = initial_key(key)
         if ik and len(by_initial.get(ik, [])) == 1:
-            return by_initial[ik][0]
+            uid = by_initial[ik][0]
+            if same_first_name(key, auth[uid]["key"]):
+                return uid
         if " " not in key and len(by_squashed.get(key, [])) == 1:
             return by_squashed[key][0]
         return None
@@ -998,6 +1017,46 @@ def _content_stamp(path: Path, rows: list[dict]) -> float:
                          encoding="utf-8")
         return 0.0
     return (now - when).total_seconds() / 86400
+
+
+def keep_vanished(rows: list[dict], sport: str, floor: int,
+                  days: int = 21) -> list[dict]:
+    """Yahoo's player list, plus anyone who was on the last one and is not now.
+
+    The list is read 25 names at a time and its order moves while it is being
+    read, so a weekly read can skip people. The one of 2026-12-21 had 1,068 NFL
+    names instead of 1,108, without Travis Etienne or Braelon Allen, and
+    whoever is not on it cannot be ranked. A name that disappears is therefore
+    kept for `days`, three weekly reads; someone really gone goes after that.
+    `gone` is the day he was first missed. Yahoo sports only: Fantrax sends
+    MLB's pool in one piece, and there a name alone does not say who it is.
+    """
+    path = LASTGOOD_DIR / f"{sport}_authority.csv"
+    if len(rows) < floor or not path.exists():
+        return rows                       # guard_source deals with a dead list
+    today = datetime.now(timezone.utc).date()
+    keys, by_initial = set(), {}
+    for r in rows:
+        k = normalize_name(r.get("name"))
+        keys.add(k)
+        by_initial.setdefault(initial_key(k), []).append((k, r))
+    kept = []
+    for p in read_csv(path):
+        k = normalize_name(p.get("name"))
+        if not k or k in keys:
+            continue
+        if any(same_first_name(k, o) and _tokens(p.get("team")) & _tokens(r.get("team"))
+               for o, r in by_initial.get(initial_key(k), []) if initial_key(k)):
+            continue                      # still there, spelled another way
+        since = p.get("gone") or today.isoformat()
+        if (today - datetime.fromisoformat(since).date()).days <= days:
+            kept.append({"name": p["name"], "team": p.get("team"),
+                         "pos": p.get("pos"), "gone": since})
+    if kept:
+        print(f"[pool]  {len(kept)} player(s) missing from Yahoo's list, kept "
+              f"from the last one: " + ", ".join(p["name"] for p in kept[:12])
+              + (" ..." if len(kept) > 12 else ""))
+    return rows + kept
 
 
 def guard_source(rows: list[dict], sport: str, source: str, floor: int,

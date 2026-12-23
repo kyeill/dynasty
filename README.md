@@ -724,12 +724,24 @@ before missed:
    shortens the first name when two players share a surname
    (`G. Antetokounmpo`, `N. Alexander-Walker`) and uses nicknames
    (`Alex Sarr`, `Nic Claxton`). None of those can match on the full name.
+   One first name must also begin the other, or it is two people: until
+   2026-12-23 Braelon Allen's rankings could land on Brandon Allen, and
+   Thaddeus Young's did land on Trae Young.
 3. **Space-less** — `joshallen` → `josh allen`. Found in DLF's ADP export,
    which wrote the #1 overall player as `JoshAllen` with no space. That source
    is gone, but exported CSVs do this often enough to keep the pass.
 
 A pass only counts when it lands on **exactly one** player — OKC rosters both
 Jalen and Jaylin Williams, and guessing is worse than reporting the miss.
+
+### Yahoo's list can come back short
+
+It is read 25 names at a time, and its order can move while it is being read, so
+a weekly read can skip people. The NFL one of 2026-12-21 had 1,068 names; two
+days later there were 1,108. Whoever is not on it cannot be ranked. So
+`keep_vanished` (NFL and NBA) keeps anyone who was on the last list
+(`lastgood/<sport>_authority.csv`) for 21 days after he disappears; the `gone`
+column there is the day he was first missed. The run prints who was kept.
 
 ### Names don't identify players (mostly a baseball problem)
 
@@ -838,12 +850,13 @@ sports is never ambiguous there to begin with.
 
 ### aliases-`<sport>`.csv
 
-Only needed when the **first initial differs** between the two sites. Currently
-two in total:
+Only needed when the **first initial differs** between the two sites, or the
+first names do not begin alike (Jacob and Jake). For example:
 
 ```
 carlton carrington,Bub Carrington     # NBA
 marquise brown,Hollywood Brown        # NFL
+jacob latz,Jake Latz                  # MLB
 ```
 
 Check `output/unmatched_<sport>.csv` after each run. Rows labelled

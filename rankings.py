@@ -37,6 +37,7 @@ import time
 from common import (HERE, LASTGOOD_DIR, OFF_SEASON, OUTPUT_DIR, PUBLISHED,
                     Fetcher, blend,
                     build_resolver, expand_abbreviated, guard_source, index_by_key,
+                    keep_vanished,
                     load_aliases, prepare_authority, read_csv, save_fullnames,
                     snapshot, to_num, value_scale, write_csv)
 
@@ -158,6 +159,9 @@ def run_sport(sport: str, args) -> int:
         parsed[name], st = guard_source(parsed[name], sport, name,
                                         int(floors.get(name, 1)), frozen_limit)
         status.append(note_published(st, cfg))
+    if cfg["name_authority"].get("kind") == "yahoo":
+        authority = keep_vanished(authority, sport,
+                                  int(floors.get("authority", 1)))
     authority, st = guard_source(authority, sport, "authority",
                                  int(floors.get("authority", 1)))
     status.append(note_published(st, cfg, flag=False))
