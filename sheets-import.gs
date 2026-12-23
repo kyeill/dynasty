@@ -25,7 +25,7 @@
  *      the note there; it deletes its own duplicates, so re-run freely).
  */
 
-var RAW = 'https://raw.githubusercontent.com/kyeill/dynasty/main/output/';
+var RAW = 'https://raw.githubusercontent.com/kyeill/dynasty-ranks/main/output/';
 var SPORTS = ['NBA', 'NFL', 'MLB'];
 
 // prefix in the repo -> suffix of the tab name here

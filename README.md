@@ -1,4 +1,4 @@
-﻿# dynasty
+﻿# dynasty-ranks
 
 Blends dynasty ranking sources into one board per sport, keyed to the exact
 player names used by a chosen **naming authority**, with position and a
