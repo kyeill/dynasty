@@ -726,7 +726,7 @@ before missed:
    (`Alex Sarr`, `Nic Claxton`). None of those can match on the full name.
    One first name must also begin the other, or it is two people: until
    2026-12-23 Braelon Allen's rankings could land on Brandon Allen, and
-   Thaddeus Young's did land on Trae Young.
+   Danny Green's Hashtag Keeper rank did lift Draymond Green 70 places.
 3. **Space-less** — `joshallen` → `josh allen`. Found in DLF's ADP export,
    which wrote the #1 overall player as `JoshAllen` with no space. That source
    is gone, but exported CSVs do this often enough to keep the pass.
