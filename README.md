@@ -908,7 +908,7 @@ Get-ChildItem output\history -Recurse -File |
 **Runs in GitHub Actions — no local machine involved.**
 `.github/workflows/refresh.yml` refreshes the boards and rosters each morning
 and commits whatever changed back to this repo. Your Sheets read those files
-from `raw.githubusercontent.com`.
+from GitHub.
 
 Six UTC cron slots and a gate that allows **one build per half-day**, tracked
 in `output/_last_slot.txt`. GitHub cron has no timezone, delivers this
@@ -946,8 +946,12 @@ python rosters.py --sport all
 ## Google Sheets
 
 `sheets-import.gs` — Apps Script living in the sheet itself. It reads the
-published CSVs from `raw.githubusercontent.com`, so it runs as you, needs no
-credentials, and depends on no local machine.
+CSVs from this repo and depends on no local machine. With a read-only GitHub key
+in the script property `GITHUB_KEY` it uses GitHub's API, which a private repo
+needs; without one it uses `raw.githubusercontent.com`, which works only while
+the repo is public. The league app reads the same files with its own copy of the
+key. When the key expires both stop with 401 or 404: make a new one and replace it
+in both.
 
 **One sheet, all three sports.** It writes seven tabs and touches nothing else,
 so the roster tabs you paste into are safe to keep alongside:

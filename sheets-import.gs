@@ -1,9 +1,13 @@
 ﻿/**
  * dynasty -> Google Sheets
  *
- * Pulls every board and roster from the public GitHub repo into tabs of the
+ * Pulls every board and roster from the GitHub repo into tabs of the
  * spreadsheet this script is attached to. GitHub Actions refreshes them each
- * morning, so this depends on no local machine and no credentials.
+ * morning, so this depends on no local machine.
+ *
+ * The repo is private, so this needs a read-only GitHub key for that one repo
+ * in the script property GITHUB_KEY (Project Settings -> Script Properties).
+ * Without one it reads the public address, which works only for a public repo.
  *
  * ONE SHEET, SIX TABS -- it does all three sports in one pass:
  *
@@ -26,6 +30,7 @@
  */
 
 var RAW = 'https://raw.githubusercontent.com/kyeill/dynasty-ranks/main/output/';
+var API = 'https://api.github.com/repos/kyeill/dynasty-ranks/contents/output/';
 var SPORTS = ['NBA', 'NFL', 'MLB'];
 
 // prefix in the repo -> suffix of the tab name here
@@ -35,6 +40,25 @@ var IMPORTS = [
 ];
 
 
+/** One file from output/: with the key through GitHub's API, else the public address. */
+function fetchFile_(file) {
+  var key = PropertiesService.getScriptProperties().getProperty('GITHUB_KEY');
+  if (key) {
+    return UrlFetchApp.fetch(API + file + '?ref=main', {
+      muteHttpExceptions: true,
+      headers: {
+        Authorization: 'Bearer ' + key.trim(),
+        Accept: 'application/vnd.github.raw+json'
+      }
+    });
+  }
+  // cache-bust: raw.githubusercontent caches hard, and a stale copy would
+  // look exactly like "the refresh didn't run".
+  return UrlFetchApp.fetch(RAW + file + '?t=' + Date.now(),
+                           { muteHttpExceptions: true });
+}
+
+
 function importAll() {
   var book = SpreadsheetApp.getActiveSpreadsheet();
   var done = [], missed = [];
@@ -42,10 +66,7 @@ function importAll() {
   SPORTS.forEach(function (sport) {
     IMPORTS.forEach(function (spec) {
       var file = spec.prefix + sport.toLowerCase() + '.csv';
-      // cache-bust: raw.githubusercontent caches hard, and a stale copy would
-      // look exactly like "the refresh didn't run".
-      var resp = UrlFetchApp.fetch(RAW + file + '?t=' + Date.now(),
-                                   { muteHttpExceptions: true });
+      var resp = fetchFile_(file);
       if (resp.getResponseCode() !== 200) {
         missed.push(file + ' (HTTP ' + resp.getResponseCode() + ')');
         return;
@@ -91,8 +112,7 @@ function importStatus_(book) {
   var rows = [refreshLine_(), ['', '', '', '', '', ''],
               ['sport', 'source', 'rows', 'stale', 'age_days', 'note']];
   SPORTS.forEach(function (sport) {
-    var url = RAW + '_source_status_' + sport.toLowerCase() + '.csv?t=' + Date.now();
-    var resp = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
+    var resp = fetchFile_('_source_status_' + sport.toLowerCase() + '.csv');
     if (resp.getResponseCode() !== 200) return;
     var parsed = parseCsv_(resp.getContentText());
     parsed.slice(1).forEach(function (r) {
@@ -115,8 +135,7 @@ function importStatus_(book) {
  * reports on a run that HAPPENED; this reports whether one happened at all.
  */
 function refreshLine_() {
-  var resp = UrlFetchApp.fetch(RAW + '_last_refresh.txt?t=' + Date.now(),
-                               { muteHttpExceptions: true });
+  var resp = fetchFile_('_last_refresh.txt');
   if (resp.getResponseCode() !== 200) {
     return ['LAST REFRESHED', 'unknown', 'could not read _last_refresh.txt',
             '', '', ''];
