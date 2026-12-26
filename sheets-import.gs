@@ -25,7 +25,7 @@
  *   3. Run `importAll` once and approve the authorization prompt.
  *      (Google warns the app is "unverified" because you wrote it.
  *       Advanced -> Go to <project> is the way through.)
- *   4. Run `createDailyTrigger` once to schedule it (10am and 7pm -- see
+ *   4. Run `createDailyTrigger` once to schedule it (6:30am, 2:30pm, 6:30pm -- see
  *      the note there; it deletes its own duplicates, so re-run freely).
  */
 
@@ -194,22 +194,13 @@ function createDailyTrigger() {
       ScriptApp.deleteTrigger(t);
     }
   });
-  // TWO imports: 10am and 7pm.
-  //
-  // The evening one came first, when GitHub was delivering this account's
-  // scheduled runs so late that the build landed in the early afternoon. A 9am
-  // import then ran BEFORE the day's build existed and copied yesterday's
-  // files -- successfully, every day, for weeks, with no error anywhere.
-  //
-  // Since the early crons were added the build lands around 7:20am, so a lone
-  // 7pm import means a morning build sits unseen for eleven hours. That is the
-  // whole reason Kyle could not see a Wednesday roster paste on Thursday
-  // morning: the build HAD picked it up at 7:33am; the sheet simply had not
-  // looked yet.
-  //
-  // 10am catches the normal morning build. 7pm stays as the backstop for the
-  // days GitHub delivers late, so neither failure mode can strand a day's data.
-  ScriptApp.newTrigger('importAll').timeBased().atHour(10).everyDays(1).create();
-  ScriptApp.newTrigger('importAll').timeBased().atHour(19).everyDays(1).create();
-  Logger.log('Daily triggers created for 10am and 7pm.');
+  // THREE imports, half an hour behind the builds of 6am, 2pm and 6pm (within
+  // 15 minutes either way: 6:15 to 6:45 and so on). A build that GitHub delivers
+  // late is picked up by the next one. An import that runs BEFORE the day's build
+  // copies yesterday's files, successfully and with no error anywhere, which
+  // happened every day for weeks in autumn 2026: keep these behind the builds.
+  [6, 14, 18].forEach(function (h) {
+    ScriptApp.newTrigger('importAll').timeBased().atHour(h).nearMinute(30).everyDays(1).inTimezone('America/New_York').create();
+  });
+  Logger.log('Daily triggers created for about 6:30am, 2:30pm and 6:30pm.');
 }

@@ -498,18 +498,22 @@ account's scheduled runs four to five hours late, so a build meant for 7am ET
 landed between 11:00 and 15:30, after the 9am import. The Sheet showed
 yesterday's numbers for weeks with nothing anywhere reporting a problem.
 
-Both halves are now set against that delay:
+Both halves are set against that delay:
 
-- **Import at 7pm** (`createDailyTrigger`), hours after the latest build seen.
-- **Two builds a day, morning and afternoon** (`output/_last_slot.txt`). One
-  per day was not enough once the early crons started landing around 7:20am:
-  anything pasted into the sheet later that morning was skipped with "already
-  refreshed" and waited until the next day. The afternoon slot still lands well
-  before the 7pm import.
-- **Extra crons at 05:13 / 06:11 / 07:07 UTC** alongside the honest 11-13 UTC
-  slots -- the same workaround sports-daily and games-history adopted. Delayed
-  four hours one lands in the morning; delivered on time they arrive at 1-3am
-  Eastern and the gate's **6am floor** rejects them.
+- **Three builds a day, at 6am, 2pm and 6pm Eastern** (his call, 2026-12-25:
+  most of his roster changes are made between 8am and 1pm;
+  `output/_last_slot.txt`). One per day was not enough: anything pasted into the
+  sheet later that morning was skipped with "already refreshed" and waited until
+  the next day.
+- **Imports half an hour behind each** (`createDailyTrigger`): 6:30am, 2:30pm,
+  6:30pm. A build that lands late is picked up by the next import.
+- **Each slot is asked for several times**, hours early and at its honest time,
+  as GitHub was four to five hours late in September and about seven in
+  December. The gate takes the first to land in a slot and rejects anything
+  before **6am**. For builds on the minute, cron-job.org can call the workflow
+  (`workflow_dispatch`), as it does for his other apps; then the crons are a backup.
+
+The league app (multi-dynasty-league) reads `output/` every hour.
 
 The floor is a floor, not a window: the old "must be exactly 7am" gate threw
 away every late run and meant the schedule never fired at all. It exists only
@@ -906,14 +910,15 @@ Get-ChildItem output\history -Recurse -File |
 ## Automatic daily refresh
 
 **Runs in GitHub Actions — no local machine involved.**
-`.github/workflows/refresh.yml` refreshes the boards and rosters each morning
+`.github/workflows/refresh.yml` refreshes the boards and rosters three times a day
 and commits whatever changed back to this repo. Your Sheets read those files
 from GitHub.
 
-Six UTC cron slots and a gate that allows **one build per half-day**, tracked
-in `output/_last_slot.txt`. GitHub cron has no timezone, delivers this
-account's runs hours late, and queues rather than guarantees -- so the gate
-asks "has this half-day been built", never "is it 7am". See **Two schedules
+Twelve UTC cron slots and a gate that allows **one build per slot** (6am, 2pm
+and 6pm Eastern), tracked in `output/_last_slot.txt`. GitHub cron has no
+timezone, delivers this account's runs hours late, and queues rather than
+guarantees -- so the gate
+asks "has this slot been built", never "is it 7am". See **Two schedules
 that must stay in order** for why that shape, and for the 6am floor.
 `[skip ci]` on the commit stops the push retriggering the workflow forever.
 
@@ -967,7 +972,7 @@ no roster yet still imports its board.
 
 **Setup / updating:** Extensions → Apps Script → paste the file → Save → run
 `importAll` and approve the "unverified app" prompt → run `createDailyTrigger`.
-That installs imports at **10am and 7pm** and deletes its own duplicates, so
+That installs imports at about **6:30am, 2:30pm and 6:30pm** and deletes its own duplicates, so
 re-running it is safe. `importRankings` survives as an alias so older triggers
 keep working.
 

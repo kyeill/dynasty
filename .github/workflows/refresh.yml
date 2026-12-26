@@ -2,26 +2,30 @@ name: Refresh boards and rosters
 
 on:
   schedule:
-    # GitHub cron is UTC only, so 7am Eastern is 11:00 UTC in summer and 12:00
-    # in winter. The gate below lets exactly one through per Eastern day.
+    # Three builds a day, at 6am, 2pm and 6pm Eastern (Kyle, 2026-12-25: most
+    # of his roster changes are made between 8am and 1pm).
     #
-    # Since ~2026-09-25 GitHub has delivered this account's scheduled runs four
-    # to five hours late across every repo, so the honest slots were landing
-    # between 11am and 3:30pm Eastern -- after the Sheet imported, which is why
-    # it showed yesterday's data for weeks. The 05-07 UTC slots are the same
-    # workaround sports-daily and games-history adopted on 2026-09-28: delayed
-    # four or five hours one of them lands in the morning; delivered on time
-    # they arrive at 1-3am Eastern and the 6am floor below throws them out. So
-    # being wrong about the delay costs nothing, and if GitHub ever recovers,
-    # the honest slots take over again.
+    # GitHub delivers this account's scheduled runs hours late: four to five in
+    # September 2026, six and a half to seven and a half in December. cron-job.org
+    # can start this workflow on the minute (workflow_dispatch); these are the
+    # backup, and the whole schedule until that is set up. Each slot is asked for
+    # hours early and again at its honest time. The gate below lets one through
+    # per slot and throws out anything before 6am, so a wrong guess about the
+    # delay costs nothing. Times are UTC: Eastern is 5 hours behind in winter.
     #
     # Off-the-hour minutes deliberately: exactly :00 is peak scheduling load.
+    - cron: "13 4 * * *"      # 6am
     - cron: "13 5 * * *"
     - cron: "11 6 * * *"
     - cron: "7 7 * * *"
     - cron: "9 11 * * *"
-    - cron: "9 12 * * *"
+    - cron: "9 12 * * *"      # 2pm
     - cron: "9 13 * * *"
+    - cron: "9 14 * * *"
+    - cron: "9 16 * * *"      # 6pm
+    - cron: "9 17 * * *"
+    - cron: "9 19 * * *"      # honest 2pm, or a late 6pm
+    - cron: "9 23 * * *"      # honest 6pm
   workflow_dispatch:
 
 permissions:
@@ -36,6 +40,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       run: ${{ steps.check.outputs.run }}
+      slot: ${{ steps.check.outputs.slot }}
     steps:
       - uses: actions/checkout@v5
       - id: check
@@ -43,8 +48,12 @@ jobs:
           hour=$(TZ=America/New_York date +%H)
           today=$(TZ=America/New_York date +%F)
           built=$(cat output/_last_refresh.txt 2>/dev/null || echo none)
-          # Morning or afternoon. Two builds a day, not one -- see below.
-          if [ "$hour" \< "12" ]; then slot=am; else slot=pm; fi
+          # Three builds a day: from 6am, from 2pm and from 6pm. See below.
+          if [ "$hour" \< "06" ]; then slot=night
+          elif [ "$hour" \< "14" ]; then slot=am
+          elif [ "$hour" \< "18" ]; then slot=pm
+          else slot=eve; fi
+          echo "slot=$slot" >> "$GITHUB_OUTPUT"
           done_slot=$(cat output/_last_slot.txt 2>/dev/null || echo none)
 
           # The gate is "has today been done yet", NOT "is it 7am". GitHub
@@ -63,16 +72,14 @@ jobs:
           # arrivals, which matter because the sources update through the
           # morning: a build at 2am would mark the day done with yesterday's
           # numbers and no later slot would correct it.
-          # ONE BUILD PER HALF-DAY, not per day. Once the early crons started
+          # ONE BUILD PER SLOT, not per day. Once the early crons started
           # landing around 7:20am Eastern, the day was finished before Kyle was
           # awake: he pasted a new NFL roster into the sheet at 9am on
           # 2026-10-28 and every later run that day skipped with "already
-          # refreshed", so his edit waited 22 hours for the next morning.
-          #
-          # An afternoon slot costs one extra run and means a morning edit to
-          # the sheet is published the same day, still comfortably before the
-          # 7pm import. The 6am floor stays: it is not about rationing runs, it
-          # is that the ranking sources update through the morning.
+          # refreshed", so his edit waited 22 hours for the next morning. The
+          # 2pm slot is there for what he pastes between 8am and 1pm. The 6am
+          # floor is not about rationing runs, it is that the ranking sources
+          # update through the morning.
           if [ "${{ github.event_name }}" != "schedule" ]; then
             reason="manual run"; go=yes
           elif [ "$hour" \< "06" ]; then
@@ -143,9 +150,7 @@ jobs:
             TZ=America/New_York date +%F > output/_last_refresh.txt
             # The slot marker is separate because the Sheet parses
             # _last_refresh.txt as a bare date for its LAST REFRESHED line.
-            h=$(TZ=America/New_York date +%H)
-            if [ "$h" \< "12" ]; then sl=am; else sl=pm; fi
-            echo "$(TZ=America/New_York date +%F) $sl" > output/_last_slot.txt
+            echo "$(TZ=America/New_York date +%F) ${{ needs.gate.outputs.slot }}" > output/_last_slot.txt
           else
             echo "boards failed -- leaving _last_refresh.txt alone so a later slot retries"
           fi
